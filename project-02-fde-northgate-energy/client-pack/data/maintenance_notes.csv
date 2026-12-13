@@ -1,0 +1,1158 @@
+logged_at,site,technician,equipment,note
+2026-05-04 06:15,North Field,VR,P-10,pressure normal
+2026-05-04 07:07,Riverbend,PN,C17,"no vibration, running smooth"
+2026-05-04 07:51,Coastal Terminal,LM,c-18,pressure normal
+2026-05-04 14:18,North Field,SM,Comp-10,greased brgs
+2026-05-04 15:00,North Field,VR,Pump-7,"routine round, nothing to report"
+2026-05-04 15:22,Riverbend,DR,Comp-14,vib normal
+2026-05-04 15:45,North Field,SM,PUMP 28,topped up oil
+2026-05-04 18:08,North Field,SM,p-04,"vib ok, temp ok"
+2026-05-04 18:26,Riverbend,JT,C-02,vib normal
+2026-05-04 22:19,Riverbend,DR,P-11,"vib hi, keep an eye"
+2026-05-04 22:29,North Field,AK,P-13,"checked, all ok"
+2026-05-04 22:33,Riverbend,PN,p-11,"checked, all ok"
+2026-05-05 06:02,North Field,SM,c-01,"vib ok, temp ok"
+2026-05-05 06:26,North Field,AK,p-25,vib normal
+2026-05-05 06:43,Riverbend,PN,C20,seal checked ok
+2026-05-05 07:32,Riverbend,DR,P-02,topped up oil
+2026-05-05 07:49,Coastal Terminal,HS,Pump-33,seal checked ok
+2026-05-05 14:31,Riverbend,DR,P-26,"routine round, nothing to report"
+2026-05-05 18:40,Coastal Terminal,RK,P-09,"vib ok, temp ok"
+2026-05-05 18:47,Riverbend,JT,C-05,"checked, all ok"
+2026-05-05 22:42,Coastal Terminal,HS,P-15,"checked, all ok"
+2026-05-06 07:34,Coastal Terminal,LM,P30,pressure normal
+2026-05-06 07:51,Coastal Terminal,RK,C15,"checked, all ok"
+2026-05-06 11:39,Riverbend,DR,P-29,pressure normal
+2026-05-06 22:24,North Field,VR,P-19,"noise normal, no vib"
+2026-05-06 22:27,North Field,AK,P-01,seal checked ok
+2026-05-06 22:52,Coastal Terminal,RK,p-39,topped up oil
+2026-05-07 07:33,Coastal Terminal,LM,P-27,"noise normal, no vib"
+2026-05-07 09:01,North Field,VR,COMP 4,vib normal
+2026-05-07 09:08,North Field,VR,C19,seal checked ok
+2026-05-07 11:58,Riverbend,DR,Comp-11,cleaned strainer
+2026-05-07 18:08,North Field,VR,P34,pressure normal
+2026-05-07 18:45,Coastal Terminal,LM,C-09,seal checked ok
+2026-05-07 22:18,Coastal Terminal,HS,Pump-36,"vib ok, temp ok"
+2026-05-08 06:26,Riverbend,DR,P-35,"checked, all ok"
+2026-05-08 07:16,North Field,SM,p-22,"no vibration, running smooth"
+2026-05-08 09:05,Riverbend,JT,P-23,vib normal
+2026-05-08 09:14,Coastal Terminal,RK,P-03,"noise normal, no vib"
+2026-05-08 09:32,Riverbend,PN,P-32,vib normal
+2026-05-08 09:33,Coastal Terminal,LM,C-03,topped up oil
+2026-05-08 11:37,North Field,VR,c-07,"noise normal, no vib"
+2026-05-08 11:56,Coastal Terminal,RK,c-12,"no leak, temp ok"
+2026-05-08 18:30,North Field,SM,COMP 16,cleaned strainer
+2026-05-08 18:58,Riverbend,PN,P14,greased brgs
+2026-05-08 22:52,North Field,AK,C13,vib normal
+2026-05-09 06:53,Coastal Terminal,LM,P-21,"no vibration, running smooth"
+2026-05-09 07:10,Riverbend,DR,Pump-20,vib normal
+2026-05-09 09:19,North Field,SM,P-16,"vib ok, temp ok"
+2026-05-09 09:32,Riverbend,DR,p-08,"no vibration, running smooth"
+2026-05-09 11:39,North Field,AK,P-37,cleaned strainer
+2026-05-09 14:57,Coastal Terminal,RK,Comp-6,topped up oil
+2026-05-09 18:34,North Field,SM,P-40,topped up oil
+2026-05-09 18:41,Riverbend,DR,c-08,"no leak, temp ok"
+2026-05-09 22:16,Riverbend,DR,P-38,"noise normal, no vib"
+2026-05-09 22:56,Coastal Terminal,HS,PUMP 18,"noise normal, no vib"
+2026-05-10 06:30,Riverbend,DR,Pump-17,"checked, all ok"
+2026-05-10 06:33,Coastal Terminal,RK,P6,greased brgs
+2026-05-10 07:34,North Field,AK,P-31,"noise normal, no vib"
+2026-05-10 15:27,Coastal Terminal,RK,Pump-24,topped up oil
+2026-05-10 15:41,Coastal Terminal,HS,P12,"no vibration, running smooth"
+2026-05-10 22:28,Riverbend,PN,p-05,vib normal
+2026-05-11 18:39,North Field,VR,Pump-28,"noise normal, no vib"
+2026-05-12 07:18,Riverbend,JT,c-17,vib normal
+2026-05-12 07:42,Riverbend,PN,C20,topped up oil
+2026-05-12 11:15,North Field,VR,P-04,"vib ok, temp ok"
+2026-05-12 11:22,Riverbend,JT,c-05,"noise normal, no vib"
+2026-05-12 11:31,Coastal Terminal,LM,P-15,"noise normal, no vib"
+2026-05-12 14:51,Riverbend,DR,C-14,seal checked ok
+2026-05-12 22:14,North Field,VR,PUMP 13,"vib ok, temp ok"
+2026-05-12 22:46,Coastal Terminal,HS,Pump-33,"vibrating, brg noisy"
+2026-05-13 11:13,North Field,VR,p-25,seal checked ok
+2026-05-13 22:30,Riverbend,PN,Pump-11,topped up oil
+2026-05-14 06:26,North Field,SM,PUMP 1,"vib ok, temp ok"
+2026-05-14 14:05,North Field,SM,P-10,"checked, all ok"
+2026-05-14 18:26,North Field,SM,p-07,cleaned strainer
+2026-05-15 06:03,Riverbend,PN,C-02,seal checked ok
+2026-05-15 06:12,Coastal Terminal,HS,Comp-9,"vib ok, temp ok"
+2026-05-15 06:26,Coastal Terminal,RK,C18,"no leak, temp ok"
+2026-05-15 11:41,North Field,SM,C-10,topped up oil
+2026-05-15 14:54,Riverbend,JT,P-02,seal checked ok
+2026-05-15 15:42,Riverbend,PN,P-23,cleaned strainer
+2026-05-15 22:32,Coastal Terminal,HS,P33,"no leak, temp ok"
+2026-05-16 07:08,Coastal Terminal,HS,PUMP 36,topped up oil
+2026-05-16 09:11,Riverbend,PN,Pump-20,"vib ok, temp ok"
+2026-05-16 14:13,Riverbend,JT,Pump-35,"checked, all ok"
+2026-05-16 14:32,Riverbend,PN,P29,vib normal
+2026-05-16 18:35,Coastal Terminal,RK,P-30,"routine round, nothing to report"
+2026-05-17 11:00,North Field,AK,P19,vib normal
+2026-05-17 11:25,Coastal Terminal,HS,PUMP 3,cleaned strainer
+2026-05-17 11:26,Riverbend,JT,P38,greased brgs
+2026-05-17 11:35,North Field,SM,C-07,"vib ok, temp ok"
+2026-05-17 11:40,Coastal Terminal,HS,PUMP 39,"vib ok, temp ok"
+2026-05-17 15:15,North Field,SM,C-01,cleaned strainer
+2026-05-17 15:36,Coastal Terminal,RK,C-03,topped up oil
+2026-05-17 15:54,Coastal Terminal,LM,PUMP 18,cleaned strainer
+2026-05-17 22:14,Coastal Terminal,LM,Comp-12,"routine round, nothing to report"
+2026-05-18 06:18,Coastal Terminal,HS,C15,topped up oil
+2026-05-18 07:46,Riverbend,JT,Comp-11,cleaned strainer
+2026-05-18 09:37,Coastal Terminal,LM,Pump-9,cleaned strainer
+2026-05-18 11:11,North Field,VR,P-40,greased brgs
+2026-05-18 15:54,Riverbend,PN,P-26,cleaned strainer
+2026-05-18 22:21,North Field,AK,Comp-4,vib normal
+2026-05-19 06:40,Coastal Terminal,LM,Pump-27,pressure normal
+2026-05-19 11:03,North Field,SM,Pump-28,vib normal
+2026-05-19 11:38,Coastal Terminal,LM,Pump-24,"checked, all ok"
+2026-05-19 11:54,North Field,SM,p-16,"checked, all ok"
+2026-05-19 14:52,Coastal Terminal,HS,C-06,greased brgs
+2026-05-19 14:57,North Field,VR,COMP 16,seal checked ok
+2026-05-19 14:59,Riverbend,DR,Pump-14,"no leak, temp ok"
+2026-05-19 15:21,North Field,SM,P-34,"no leak, temp ok"
+2026-05-19 18:42,Riverbend,DR,c-17,"no leak, temp ok"
+2026-05-20 06:11,Riverbend,JT,P-32,"noise normal, no vib"
+2026-05-20 07:03,North Field,VR,Pump-31,vib normal
+2026-05-20 07:32,Riverbend,JT,C20,seal checked ok
+2026-05-20 15:45,Riverbend,DR,C-08,topped up oil
+2026-05-20 22:23,Coastal Terminal,HS,PUMP 21,seal checked ok
+2026-05-20 22:48,North Field,VR,C-19,seal checked ok
+2026-05-21 06:23,North Field,AK,P-04,topped up oil
+2026-05-21 07:24,North Field,VR,C-13,greased brgs
+2026-05-21 09:21,Coastal Terminal,RK,P-12,seal checked ok
+2026-05-21 14:08,North Field,SM,P-22,"routine round, nothing to report"
+2026-05-21 14:10,Riverbend,JT,C14,"no vibration, running smooth"
+2026-05-21 14:28,Riverbend,DR,P-11,"routine round, nothing to report"
+2026-05-21 22:10,North Field,SM,P7,cleaned strainer
+2026-05-22 06:23,Riverbend,JT,c-05,topped up oil
+2026-05-22 07:31,Riverbend,PN,p-05,"no vibration, running smooth"
+2026-05-22 09:04,Riverbend,PN,P-08,"no vibration, running smooth"
+2026-05-22 09:16,Riverbend,DR,Pump-17,cleaned strainer
+2026-05-22 14:17,North Field,VR,P10,"no leak, temp ok"
+2026-05-22 22:09,North Field,AK,Pump-37,"routine round, nothing to report"
+2026-05-23 06:10,Coastal Terminal,LM,PUMP 6,pressure normal
+2026-05-23 06:12,Coastal Terminal,RK,P-36,cleaned strainer
+2026-05-23 06:27,Coastal Terminal,HS,PUMP 15,"noise normal, no vib"
+2026-05-24 06:50,Coastal Terminal,RK,PUMP 30,topped up oil
+2026-05-24 07:20,Coastal Terminal,HS,P-33,"no vibration, running smooth"
+2026-05-24 07:38,North Field,SM,PUMP 25,"noise normal, no vib"
+2026-05-24 15:26,North Field,VR,P-01,"no leak, temp ok"
+2026-05-24 22:09,Riverbend,JT,Comp-2,"routine round, nothing to report"
+2026-05-25 06:05,Riverbend,PN,p-02,pressure normal
+2026-05-25 06:24,North Field,VR,C-01,cleaned strainer
+2026-05-25 11:24,Riverbend,PN,p-23,topped up oil
+2026-05-25 15:12,North Field,VR,c-10,greased brgs
+2026-05-25 15:46,Riverbend,PN,P-35,"routine round, nothing to report"
+2026-05-25 18:55,Riverbend,JT,P-38,"vib ok, temp ok"
+2026-05-25 22:25,North Field,AK,Pump-13,"routine round, nothing to report"
+2026-05-25 22:39,Riverbend,DR,p-20,"vibrating, brg noisy"
+2026-05-26 14:23,Coastal Terminal,HS,C-09,pressure normal
+2026-05-27 06:00,Riverbend,DR,C11,greased brgs
+2026-05-27 06:58,North Field,SM,Comp-4,"no leak, temp ok"
+2026-05-27 11:02,Coastal Terminal,RK,p-39,cleaned strainer
+2026-05-27 11:48,Coastal Terminal,RK,COMP 12,"noise normal, no vib"
+2026-05-27 14:02,Riverbend,DR,C17,greased brgs
+2026-05-27 14:22,Coastal Terminal,RK,Comp-18,"routine round, nothing to report"
+2026-05-27 15:15,Riverbend,JT,P-20,"vibrating, brg noisy"
+2026-05-27 15:20,Riverbend,PN,P-20,greased brgs
+2026-05-27 15:56,North Field,AK,P-34,greased brgs
+2026-05-27 18:52,Coastal Terminal,RK,P-03,"noise normal, no vib"
+2026-05-27 22:20,Coastal Terminal,RK,P18,"checked, all ok"
+2026-05-27 22:44,North Field,SM,C-07,"checked, all ok"
+2026-05-28 06:46,Riverbend,PN,P-14,"no vibration, running smooth"
+2026-05-28 06:57,North Field,AK,P-31,"vib ok, temp ok"
+2026-05-28 07:44,Riverbend,JT,Pump-29,"checked, all ok"
+2026-05-28 09:54,North Field,VR,P-28,pressure normal
+2026-05-28 11:40,Riverbend,DR,p-32,"checked, all ok"
+2026-05-28 14:11,Riverbend,JT,Comp-20,"no vibration, running smooth"
+2026-05-29 06:06,Riverbend,DR,c-08,"routine round, nothing to report"
+2026-05-29 06:22,Riverbend,PN,P26,"no vibration, running smooth"
+2026-05-29 06:36,Coastal Terminal,LM,C-06,"checked, all ok"
+2026-05-29 07:08,Riverbend,JT,P-11,"checked, all ok"
+2026-05-29 11:21,Coastal Terminal,RK,PUMP 24,seal checked ok
+2026-05-29 11:59,Riverbend,DR,P-08,pressure normal
+2026-05-29 18:31,Coastal Terminal,HS,C-03,"checked, all ok"
+2026-05-29 22:04,North Field,AK,C16,vib normal
+2026-05-29 22:51,Coastal Terminal,RK,Pump-27,vib normal
+2026-05-30 06:21,North Field,SM,PUMP 19,"routine round, nothing to report"
+2026-05-30 06:34,Coastal Terminal,LM,P-12,greased brgs
+2026-05-30 07:14,Riverbend,DR,c-02,"vibrating, brg noisy"
+2026-05-30 18:34,North Field,AK,P-40,"checked, all ok"
+2026-05-30 22:57,North Field,VR,PUMP 4,pressure normal
+2026-05-31 06:28,North Field,SM,P7,"checked, all ok"
+2026-05-31 06:49,Coastal Terminal,HS,p-21,"vib ok, temp ok"
+2026-05-31 09:18,Riverbend,JT,Pump-20,"repaired, bearing replaced"
+2026-05-31 11:29,Coastal Terminal,RK,C-15,"no vibration, running smooth"
+2026-05-31 15:41,North Field,AK,Pump-1,"no leak, temp ok"
+2026-05-31 22:03,Riverbend,JT,Pump-17,topped up oil
+2026-05-31 22:38,Coastal Terminal,RK,P-09,vib normal
+2026-06-01 07:03,Riverbend,PN,C-14,topped up oil
+2026-06-02 07:09,North Field,AK,Pump-16,"repaired, bearing replaced"
+2026-06-02 07:21,North Field,SM,C-13,cleaned strainer
+2026-06-02 11:30,North Field,SM,P-22,seal checked ok
+2026-06-02 14:22,Riverbend,PN,P-38,seal checked ok
+2026-06-02 15:37,Riverbend,PN,P-05,"vib ok, temp ok"
+2026-06-02 18:38,North Field,AK,C19,topped up oil
+2026-06-02 22:15,North Field,VR,Pump-10,"no vibration, running smooth"
+2026-06-02 22:20,North Field,VR,p-37,"no vibration, running smooth"
+2026-06-02 22:52,Coastal Terminal,RK,p-30,pressure normal
+2026-06-03 07:32,Coastal Terminal,HS,P-39,seal checked ok
+2026-06-03 09:36,Riverbend,DR,p-02,"noise normal, no vib"
+2026-06-03 11:15,North Field,SM,C-07,"no leak, temp ok"
+2026-06-03 14:54,Riverbend,DR,C-17,"no vibration, running smooth"
+2026-06-03 15:51,North Field,VR,Comp-1,topped up oil
+2026-06-03 18:49,Coastal Terminal,RK,P33,"routine round, nothing to report"
+2026-06-04 11:12,Riverbend,PN,C-05,"vib ok, temp ok"
+2026-06-04 15:36,Coastal Terminal,HS,p-03,seal checked ok
+2026-06-04 22:11,Riverbend,DR,C-02,"no leak, temp ok"
+2026-06-05 06:13,North Field,AK,C-04,"checked, all ok"
+2026-06-05 06:18,Coastal Terminal,HS,P-06,"routine round, nothing to report"
+2026-06-05 07:45,Coastal Terminal,RK,P-36,"no leak, temp ok"
+2026-06-05 18:55,Coastal Terminal,HS,PUMP 15,"routine round, nothing to report"
+2026-06-05 22:54,North Field,AK,P-34,"checked, all ok"
+2026-06-06 06:48,North Field,VR,P-13,pressure normal
+2026-06-06 07:18,Riverbend,DR,P-35,pressure normal
+2026-06-06 14:14,Riverbend,DR,Pump-29,topped up oil
+2026-06-06 14:27,Riverbend,PN,P-26,"noise normal, no vib"
+2026-06-06 14:39,Riverbend,DR,PUMP 32,pressure normal
+2026-06-06 14:51,Riverbend,DR,Comp-8,cleaned strainer
+2026-06-06 14:58,North Field,SM,Comp-10,"no leak, temp ok"
+2026-06-06 18:04,North Field,AK,C-16,pressure normal
+2026-06-06 18:25,North Field,VR,P-25,seal checked ok
+2026-06-06 18:35,Coastal Terminal,HS,P27,"no vibration, running smooth"
+2026-06-06 22:43,Riverbend,DR,P-23,"checked, all ok"
+2026-06-07 06:21,Coastal Terminal,HS,COMP 18,"no vibration, running smooth"
+2026-06-07 09:45,Coastal Terminal,LM,COMP 9,"vib ok, temp ok"
+2026-06-08 06:09,North Field,AK,Pump-40,"no vibration, running smooth"
+2026-06-08 06:18,North Field,SM,p-31,"no leak, temp ok"
+2026-06-08 07:28,Riverbend,DR,PUMP 8,greased brgs
+2026-06-08 07:29,Riverbend,PN,COMP 20,cleaned strainer
+2026-06-08 09:00,Coastal Terminal,HS,C-06,cleaned strainer
+2026-06-08 09:28,Coastal Terminal,HS,P-21,"no leak, temp ok"
+2026-06-08 15:51,Riverbend,JT,P-20,"checked, all ok"
+2026-06-08 18:41,Coastal Terminal,RK,c-12,"no leak, temp ok"
+2026-06-08 18:54,Coastal Terminal,RK,P-24,"no leak, temp ok"
+2026-06-09 06:07,Riverbend,DR,Comp-11,"no vibration, running smooth"
+2026-06-09 06:20,North Field,SM,C-13,vib normal
+2026-06-09 06:21,North Field,AK,COMP 19,"no vibration, running smooth"
+2026-06-09 09:33,Riverbend,DR,Pump-11,greased brgs
+2026-06-09 11:52,Coastal Terminal,HS,P12,seal checked ok
+2026-06-09 14:27,North Field,VR,P-19,vib normal
+2026-06-09 18:44,Coastal Terminal,LM,p-18,"checked, all ok"
+2026-06-10 07:12,North Field,SM,P-04,"no leak, temp ok"
+2026-06-10 09:51,Riverbend,DR,c-14,"routine round, nothing to report"
+2026-06-10 15:07,Coastal Terminal,HS,C3,"no leak, temp ok"
+2026-06-10 15:15,Riverbend,JT,P14,"routine round, nothing to report"
+2026-06-10 18:50,North Field,VR,P-28,cleaned strainer
+2026-06-11 15:42,North Field,AK,P7,cleaned strainer
+2026-06-11 18:12,North Field,AK,Comp-7,cleaned strainer
+2026-06-11 22:35,Coastal Terminal,RK,P-09,vib normal
+2026-06-12 06:44,Coastal Terminal,LM,P-30,cleaned strainer
+2026-06-12 07:03,Riverbend,JT,p-38,"noise normal, no vib"
+2026-06-13 06:37,Coastal Terminal,RK,P-39,"vib ok, temp ok"
+2026-06-13 06:46,Riverbend,DR,c-02,vib normal
+2026-06-13 07:58,North Field,SM,COMP 1,topped up oil
+2026-06-13 11:02,Riverbend,DR,P-17,greased brgs
+2026-06-13 11:03,Coastal Terminal,HS,P33,"routine round, nothing to report"
+2026-06-13 11:45,North Field,AK,C-10,"routine round, nothing to report"
+2026-06-13 15:07,Coastal Terminal,HS,C15,cleaned strainer
+2026-06-13 15:22,Riverbend,PN,C-05,"no leak, temp ok"
+2026-06-13 15:43,Riverbend,PN,c-17,"no vibration, running smooth"
+2026-06-13 18:46,North Field,SM,P-01,cleaned strainer
+2026-06-14 06:18,Riverbend,DR,PUMP 5,"vib ok, temp ok"
+2026-06-14 06:54,North Field,AK,P-22,"no leak, temp ok"
+2026-06-14 07:44,Coastal Terminal,HS,P27,pressure normal
+2026-06-14 14:33,North Field,AK,P-13,"vib ok, temp ok"
+2026-06-14 14:57,Riverbend,PN,P2,"vibrating, brg noisy"
+2026-06-14 15:12,North Field,SM,P-10,vib normal
+2026-06-14 22:28,Coastal Terminal,LM,P-03,"no vibration, running smooth"
+2026-06-14 22:58,North Field,VR,P-16,"noise normal, no vib"
+2026-06-15 06:53,Riverbend,DR,PUMP 2,"vibrating, brg noisy"
+2026-06-15 07:25,North Field,AK,P-37,cleaned strainer
+2026-06-15 09:28,Coastal Terminal,RK,COMP 18,cleaned strainer
+2026-06-15 11:27,Coastal Terminal,RK,P-15,"routine round, nothing to report"
+2026-06-15 14:04,Coastal Terminal,RK,C-12,"vib ok, temp ok"
+2026-06-16 06:49,Coastal Terminal,LM,P-12,"noise normal, no vib"
+2026-06-16 07:04,North Field,VR,Comp-13,"no leak, temp ok"
+2026-06-16 07:37,Riverbend,DR,C-11,greased brgs
+2026-06-16 09:36,Riverbend,JT,PUMP 2,brg noise + vib
+2026-06-16 11:03,Riverbend,PN,P-23,pressure normal
+2026-06-16 11:22,Riverbend,DR,P-11,"no vibration, running smooth"
+2026-06-16 15:11,Riverbend,PN,p-02,"no vibration, running smooth"
+2026-06-16 15:12,Riverbend,PN,Comp-8,pressure normal
+2026-06-16 18:07,Coastal Terminal,RK,P-36,"routine round, nothing to report"
+2026-06-16 18:23,North Field,AK,P-34,"no vibration, running smooth"
+2026-06-17 07:44,Riverbend,JT,P-35,pressure normal
+2026-06-17 09:53,North Field,SM,COMP 4,"vib ok, temp ok"
+2026-06-17 11:07,Riverbend,JT,P-26,pressure normal
+2026-06-17 14:35,Coastal Terminal,RK,Comp-6,"noise normal, no vib"
+2026-06-17 14:38,Coastal Terminal,HS,P-21,"no vibration, running smooth"
+2026-06-17 18:20,North Field,AK,p-40,greased brgs
+2026-06-17 22:11,North Field,SM,c-16,"no vibration, running smooth"
+2026-06-18 07:09,Coastal Terminal,LM,P6,"no leak, temp ok"
+2026-06-18 07:45,Riverbend,DR,PUMP 8,pressure normal
+2026-06-18 15:45,North Field,SM,p-31,pressure normal
+2026-06-18 15:47,Coastal Terminal,HS,p-18,topped up oil
+2026-06-18 18:03,Riverbend,PN,PUMP 29,seal checked ok
+2026-06-18 18:17,North Field,SM,p-25,"no leak, temp ok"
+2026-06-18 22:33,Coastal Terminal,HS,C-03,"routine round, nothing to report"
+2026-06-18 22:41,North Field,VR,P-19,"no vibration, running smooth"
+2026-06-19 06:17,Riverbend,JT,Pump-2,"repaired, bearing replaced"
+2026-06-19 06:21,Coastal Terminal,LM,p-09,"no vibration, running smooth"
+2026-06-19 06:44,Coastal Terminal,LM,P-24,"checked, all ok"
+2026-06-19 15:09,Riverbend,PN,Pump-20,cleaned strainer
+2026-06-19 15:46,Riverbend,DR,P-32,"vib ok, temp ok"
+2026-06-20 07:32,Riverbend,DR,P5,"repaired, bearing replaced"
+2026-06-20 14:38,Riverbend,DR,C-20,"routine round, nothing to report"
+2026-06-20 14:56,North Field,SM,C-01,pressure normal
+2026-06-20 15:54,Coastal Terminal,HS,C9,"routine round, nothing to report"
+2026-06-21 09:50,Coastal Terminal,HS,P33,"noise normal, no vib"
+2026-06-21 11:47,Riverbend,JT,C-14,"routine round, nothing to report"
+2026-06-21 11:55,Coastal Terminal,HS,P-30,"noise normal, no vib"
+2026-06-21 14:16,North Field,AK,COMP 19,pressure normal
+2026-06-21 22:09,Riverbend,JT,P-14,topped up oil
+2026-06-22 11:25,Riverbend,JT,C-17,topped up oil
+2026-06-22 15:40,North Field,AK,p-04,seal checked ok
+2026-06-23 07:08,Coastal Terminal,HS,COMP 15,"no leak, temp ok"
+2026-06-23 09:31,North Field,AK,PUMP 28,"noise normal, no vib"
+2026-06-23 14:42,North Field,VR,COMP 10,"routine round, nothing to report"
+2026-06-23 22:44,North Field,SM,C-07,vib normal
+2026-06-24 06:18,Riverbend,JT,C-11,cleaned strainer
+2026-06-24 06:45,Riverbend,DR,Pump-23,seal checked ok
+2026-06-24 09:54,Riverbend,JT,PUMP 17,"vib ok, temp ok"
+2026-06-24 09:55,Coastal Terminal,RK,Comp-12,"no vibration, running smooth"
+2026-06-24 15:34,North Field,AK,C-13,back in service after seal change
+2026-06-24 15:59,Riverbend,JT,C5,topped up oil
+2026-06-24 18:35,North Field,SM,Pump-7,cleaned strainer
+2026-06-24 22:09,Riverbend,JT,P11,pressure normal
+2026-06-24 22:14,Riverbend,DR,p-02,cleaned strainer
+2026-06-25 06:01,Riverbend,JT,P-35,cleaned strainer
+2026-06-25 06:52,Riverbend,PN,P38,"vib ok, temp ok"
+2026-06-25 07:16,North Field,VR,P-19,topped up oil
+2026-06-25 11:05,North Field,SM,P-22,"vib ok, temp ok"
+2026-06-25 11:22,North Field,AK,Pump-37,"checked, all ok"
+2026-06-25 15:01,Coastal Terminal,RK,p-39,"vib ok, temp ok"
+2026-06-25 15:11,Coastal Terminal,HS,Pump-27,"no leak, temp ok"
+2026-06-25 15:38,Coastal Terminal,RK,p-03,"repaired, bearing replaced"
+2026-06-25 18:54,Coastal Terminal,HS,P-12,"routine round, nothing to report"
+2026-06-25 22:08,North Field,VR,Pump-16,pressure normal
+2026-06-25 22:14,North Field,VR,P-01,"vib ok, temp ok"
+2026-06-25 22:46,Coastal Terminal,LM,p-21,"no leak, temp ok"
+2026-06-26 06:30,Riverbend,DR,Pump-29,cleaned strainer
+2026-06-26 09:28,North Field,AK,P-10,"noise normal, no vib"
+2026-06-26 11:21,North Field,VR,P13,"noise normal, no vib"
+2026-06-26 11:21,North Field,VR,P-31,pressure normal
+2026-06-26 11:43,Riverbend,DR,C-08,pressure normal
+2026-06-26 18:57,Riverbend,JT,C-02,pressure normal
+2026-06-26 22:40,Riverbend,DR,P-05,topped up oil
+2026-06-27 06:57,North Field,VR,P40,pressure normal
+2026-06-27 07:09,North Field,AK,COMP 13,topped up oil
+2026-06-27 07:26,Coastal Terminal,RK,COMP 9,"no vibration, running smooth"
+2026-06-27 07:33,North Field,SM,P-34,cleaned strainer
+2026-06-27 07:49,Coastal Terminal,LM,C18,"checked, all ok"
+2026-06-27 22:27,Riverbend,PN,P32,pressure normal
+2026-06-27 22:46,Coastal Terminal,HS,COMP 3,"no leak, temp ok"
+2026-06-28 07:41,Coastal Terminal,LM,P-24,topped up oil
+2026-06-28 11:11,Coastal Terminal,RK,P-15,vib normal
+2026-06-28 14:02,Coastal Terminal,HS,Comp-6,"checked, all ok"
+2026-06-28 15:34,Riverbend,PN,P-08,"checked, all ok"
+2026-06-29 07:45,Coastal Terminal,LM,p-06,topped up oil
+2026-06-29 11:01,Coastal Terminal,RK,P-18,"no leak, temp ok"
+2026-06-29 11:35,North Field,VR,P-25,vib normal
+2026-06-29 14:36,Riverbend,PN,PUMP 26,greased brgs
+2026-06-29 15:10,Coastal Terminal,HS,P-36,"checked, all ok"
+2026-06-29 22:48,Riverbend,JT,C-17,"routine round, nothing to report"
+2026-06-29 22:54,North Field,AK,C-04,"no vibration, running smooth"
+2026-06-30 07:20,North Field,VR,COMP 16,"no leak, temp ok"
+2026-06-30 11:37,North Field,SM,P-04,seal checked ok
+2026-06-30 18:19,North Field,SM,c-19,"noise normal, no vib"
+2026-06-30 22:17,North Field,VR,C7,"routine round, nothing to report"
+2026-07-01 06:56,Coastal Terminal,HS,C-15,pressure normal
+2026-07-01 07:54,Riverbend,DR,P-29,"vib high, told shift lead"
+2026-07-01 11:40,North Field,VR,c-01,"checked, all ok"
+2026-07-01 14:13,Riverbend,PN,C-20,"vib ok, temp ok"
+2026-07-01 14:46,Riverbend,PN,P17,"no leak, temp ok"
+2026-07-01 18:36,North Field,SM,C-10,vib normal
+2026-07-02 06:38,Coastal Terminal,LM,P9,greased brgs
+2026-07-02 09:27,Riverbend,DR,P-20,seal checked ok
+2026-07-02 11:17,Coastal Terminal,HS,PUMP 21,"checked, all ok"
+2026-07-02 18:43,Riverbend,PN,PUMP 14,vib normal
+2026-07-03 06:11,North Field,VR,Pump-22,"no leak, temp ok"
+2026-07-03 06:53,Riverbend,DR,COMP 14,"noise normal, no vib"
+2026-07-03 15:41,North Field,VR,Pump-1,seal checked ok
+2026-07-03 18:45,Coastal Terminal,LM,Pump-30,"vib ok, temp ok"
+2026-07-03 18:51,North Field,SM,Pump-7,pressure normal
+2026-07-04 06:09,Riverbend,DR,P-11,seal checked ok
+2026-07-04 09:03,North Field,SM,P-31,"noise normal, no vib"
+2026-07-04 09:14,Coastal Terminal,HS,P27,cleaned strainer
+2026-07-04 09:19,Riverbend,DR,P-05,vib normal
+2026-07-04 11:13,North Field,SM,PUMP 37,pressure normal
+2026-07-04 11:33,North Field,VR,p-16,cleaned strainer
+2026-07-04 15:55,Coastal Terminal,RK,P-33,"checked, all ok"
+2026-07-05 09:04,Riverbend,PN,Pump-8,"checked, all ok"
+2026-07-05 15:52,Coastal Terminal,RK,C-09,"no leak, temp ok"
+2026-07-05 18:49,Riverbend,JT,P-29,cleaned strainer
+2026-07-05 18:55,Coastal Terminal,RK,COMP 3,cleaned strainer
+2026-07-05 22:46,Riverbend,DR,p-38,topped up oil
+2026-07-06 07:47,Coastal Terminal,HS,p-03,pressure normal
+2026-07-06 07:47,Riverbend,DR,p-23,"noise normal, no vib"
+2026-07-06 09:38,North Field,SM,PUMP 28,greased brgs
+2026-07-06 11:03,Riverbend,JT,C11,topped up oil
+2026-07-06 14:05,Coastal Terminal,RK,C-12,cleaned strainer
+2026-07-06 14:44,Coastal Terminal,LM,Pump-39,"vib ok, temp ok"
+2026-07-06 18:09,Riverbend,DR,P35,seal checked ok
+2026-07-06 22:09,Riverbend,PN,C2,greased brgs
+2026-07-07 06:58,North Field,VR,PUMP 40,"noise normal, no vib"
+2026-07-07 09:34,Coastal Terminal,LM,P-12,"no leak, temp ok"
+2026-07-07 14:18,Riverbend,JT,Pump-32,"noise normal, no vib"
+2026-07-07 15:38,Riverbend,DR,C5,topped up oil
+2026-07-07 15:55,Riverbend,DR,P-02,"routine round, nothing to report"
+2026-07-08 07:07,North Field,AK,p-19,"vib ok, temp ok"
+2026-07-08 07:18,North Field,SM,COMP 4,"checked, all ok"
+2026-07-08 07:33,North Field,VR,P-10,"no vibration, running smooth"
+2026-07-08 07:34,Coastal Terminal,LM,Comp-18,"routine round, nothing to report"
+2026-07-08 11:49,Coastal Terminal,LM,c-06,"repaired, bearing replaced"
+2026-07-08 15:34,Riverbend,DR,P17,"noise normal, no vib"
+2026-07-08 15:45,Coastal Terminal,RK,p-36,"routine round, nothing to report"
+2026-07-08 18:19,North Field,SM,P-13,vib normal
+2026-07-08 18:25,North Field,VR,C-13,seal checked ok
+2026-07-08 22:15,North Field,AK,C-07,"no leak, temp ok"
+2026-07-08 22:16,North Field,VR,C-10,greased brgs
+2026-07-09 06:19,North Field,SM,p-34,"noise normal, no vib"
+2026-07-09 06:48,Coastal Terminal,HS,P24,"vib ok, temp ok"
+2026-07-09 07:04,Riverbend,PN,C-08,"no leak, temp ok"
+2026-07-10 06:27,Riverbend,JT,Comp-17,"checked, all ok"
+2026-07-10 06:59,Riverbend,PN,p-26,greased brgs
+2026-07-10 14:15,Coastal Terminal,HS,COMP 15,greased brgs
+2026-07-10 14:18,Coastal Terminal,LM,Pump-30,"noise normal, no vib"
+2026-07-10 15:04,Riverbend,DR,p-14,greased brgs
+2026-07-10 18:02,North Field,SM,Pump-7,"no leak, temp ok"
+2026-07-10 22:25,Riverbend,PN,C-20,"no leak, temp ok"
+2026-07-11 09:52,Coastal Terminal,RK,P-18,greased brgs
+2026-07-11 18:43,Coastal Terminal,LM,c-06,cleaned strainer
+2026-07-12 07:09,North Field,AK,p-04,pressure normal
+2026-07-12 07:22,North Field,SM,C-19,"noise normal, no vib"
+2026-07-12 09:20,Coastal Terminal,RK,P-21,pressure normal
+2026-07-12 09:21,Riverbend,DR,P-20,greased brgs
+2026-07-12 11:19,North Field,VR,p-01,"no leak, temp ok"
+2026-07-12 15:23,North Field,AK,PUMP 25,"checked, all ok"
+2026-07-12 18:21,Coastal Terminal,LM,P-06,"checked, all ok"
+2026-07-12 22:47,Riverbend,JT,C-14,pressure normal
+2026-07-13 06:48,Coastal Terminal,RK,P-15,"new brg fitted, running"
+2026-07-13 07:43,Riverbend,DR,C-11,vib normal
+2026-07-13 07:51,North Field,SM,C-16,"no leak, temp ok"
+2026-07-13 09:46,North Field,AK,Pump-31,"new brg fitted, running"
+2026-07-13 11:24,North Field,SM,C-01,"no leak, temp ok"
+2026-07-13 15:52,Coastal Terminal,LM,P-09,topped up oil
+2026-07-14 09:17,North Field,AK,P-37,"routine round, nothing to report"
+2026-07-14 09:17,North Field,SM,P-40,seal checked ok
+2026-07-14 11:04,North Field,VR,PUMP 16,pressure normal
+2026-07-14 11:17,Coastal Terminal,HS,COMP 3,"checked, all ok"
+2026-07-14 14:12,North Field,SM,P-22,greased brgs
+2026-07-14 18:16,Coastal Terminal,HS,P27,"vib ok, temp ok"
+2026-07-15 07:13,North Field,VR,C-04,"no leak, temp ok"
+2026-07-15 07:44,Riverbend,PN,P-38,"no leak, temp ok"
+2026-07-15 09:02,Coastal Terminal,RK,PUMP 3,pressure normal
+2026-07-15 09:40,Riverbend,JT,P-08,greased brgs
+2026-07-15 18:02,Coastal Terminal,HS,P39,"routine round, nothing to report"
+2026-07-15 18:31,Riverbend,DR,P-05,vib normal
+2026-07-16 07:46,Coastal Terminal,RK,P36,"vib ok, temp ok"
+2026-07-16 11:15,Riverbend,PN,Pump-2,"vib ok, temp ok"
+2026-07-16 11:38,North Field,AK,C-10,vib normal
+2026-07-16 18:08,Riverbend,PN,P-11,greased brgs
+2026-07-16 18:28,North Field,AK,PUMP 28,seal checked ok
+2026-07-16 18:53,Riverbend,JT,C-02,seal checked ok
+2026-07-16 22:41,Riverbend,PN,P-23,seal checked ok
+2026-07-17 06:47,Riverbend,JT,P-26,seal checked ok
+2026-07-17 06:53,North Field,VR,p-31,"routine round, nothing to report"
+2026-07-17 07:57,Coastal Terminal,HS,Pump-33,vib normal
+2026-07-17 09:29,Riverbend,DR,c-05,"noise normal, no vib"
+2026-07-17 14:42,Coastal Terminal,LM,C9,greased brgs
+2026-07-17 22:54,Riverbend,PN,Comp-8,pressure normal
+2026-07-18 07:45,North Field,AK,PUMP 10,"no leak, temp ok"
+2026-07-18 07:47,Riverbend,JT,P-29,"noise normal, no vib"
+2026-07-18 11:11,Coastal Terminal,RK,p-18,vib normal
+2026-07-18 11:15,North Field,SM,C7,"routine round, nothing to report"
+2026-07-18 22:54,Riverbend,DR,Pump-32,"no vibration, running smooth"
+2026-07-19 06:00,Coastal Terminal,RK,P24,"noise normal, no vib"
+2026-07-19 06:46,North Field,SM,P-19,pressure normal
+2026-07-19 06:52,Coastal Terminal,HS,P21,"routine round, nothing to report"
+2026-07-19 07:02,North Field,AK,P7,"routine round, nothing to report"
+2026-07-19 15:18,Coastal Terminal,HS,c-18,seal checked ok
+2026-07-19 22:00,North Field,SM,p-13,topped up oil
+2026-07-19 22:04,Riverbend,DR,P-35,vib normal
+2026-07-19 22:25,Coastal Terminal,HS,P-06,"noise normal, no vib"
+2026-07-19 22:49,Coastal Terminal,LM,COMP 12,"no vibration, running smooth"
+2026-07-20 11:12,North Field,SM,P-34,"vib ok, temp ok"
+2026-07-20 22:07,Coastal Terminal,HS,P-30,"no vibration, running smooth"
+2026-07-20 22:12,Coastal Terminal,RK,P12,"no vibration, running smooth"
+2026-07-21 06:51,Coastal Terminal,HS,P-15,"routine round, nothing to report"
+2026-07-21 09:08,North Field,SM,Pump-40,"no vibration, running smooth"
+2026-07-21 09:52,Coastal Terminal,HS,Comp-3,"noise normal, no vib"
+2026-07-21 11:10,Coastal Terminal,RK,C-06,topped up oil
+2026-07-21 14:19,Riverbend,JT,P-17,seal checked ok
+2026-07-21 18:32,North Field,SM,C13,"noise normal, no vib"
+2026-07-22 06:32,North Field,VR,Pump-37,topped up oil
+2026-07-22 07:46,Riverbend,DR,PUMP 20,"routine round, nothing to report"
+2026-07-22 07:50,North Field,AK,P-04,pressure normal
+2026-07-22 09:18,Riverbend,DR,Pump-5,"checked, all ok"
+2026-07-22 09:21,Riverbend,JT,C20,pressure normal
+2026-07-22 11:17,North Field,AK,P-01,"no vibration, running smooth"
+2026-07-22 15:34,North Field,VR,P-25,vib normal
+2026-07-22 15:45,North Field,SM,P-16,cleaned strainer
+2026-07-22 18:37,Riverbend,DR,P-38,"routine round, nothing to report"
+2026-07-22 18:44,Riverbend,JT,COMP 17,"no vibration, running smooth"
+2026-07-22 18:51,Coastal Terminal,RK,Pump-39,topped up oil
+2026-07-23 07:16,Coastal Terminal,HS,C-15,pressure normal
+2026-07-23 09:55,Coastal Terminal,LM,P-36,"vib ok, temp ok"
+2026-07-23 11:03,Riverbend,JT,p-14,pressure normal
+2026-07-23 11:22,North Field,AK,P-22,"routine round, nothing to report"
+2026-07-24 06:02,Riverbend,JT,Comp-14,"vib ok, temp ok"
+2026-07-24 09:50,North Field,VR,p-28,"vib ok, temp ok"
+2026-07-24 09:50,Riverbend,DR,P-35,restarted after repair
+2026-07-24 11:20,Riverbend,PN,P-26,"vibration up, logged"
+2026-07-24 14:32,North Field,VR,c-19,seal checked ok
+2026-07-24 14:45,Riverbend,PN,C11,greased brgs
+2026-07-24 18:51,Riverbend,DR,P-11,topped up oil
+2026-07-25 06:09,North Field,VR,C-10,cleaned strainer
+2026-07-25 06:53,North Field,AK,C1,"vib ok, temp ok"
+2026-07-25 11:33,Riverbend,JT,P-26,"vibration up, logged"
+2026-07-25 14:46,Coastal Terminal,HS,P-09,cleaned strainer
+2026-07-25 15:21,Riverbend,JT,P-32,cleaned strainer
+2026-07-25 18:56,Coastal Terminal,RK,Pump-27,"noise normal, no vib"
+2026-07-26 07:41,North Field,SM,C-16,"noise normal, no vib"
+2026-07-26 07:54,Riverbend,JT,Pump-11,shaking more than usual
+2026-07-26 09:43,North Field,SM,p-10,"routine round, nothing to report"
+2026-07-26 11:09,Coastal Terminal,HS,c-09,"checked, all ok"
+2026-07-27 07:06,North Field,SM,c-07,vib normal
+2026-07-27 09:32,North Field,AK,P-31,"no vibration, running smooth"
+2026-07-27 11:59,North Field,SM,P7,topped up oil
+2026-07-27 14:36,Coastal Terminal,HS,C12,vib normal
+2026-07-27 15:20,Riverbend,JT,C-08,"vib ok, temp ok"
+2026-07-27 18:17,North Field,VR,p-34,"noise normal, no vib"
+2026-07-27 22:56,Coastal Terminal,LM,P33,vib normal
+2026-07-28 07:41,North Field,AK,Comp-4,greased brgs
+2026-07-28 07:41,Riverbend,DR,Comp-5,greased brgs
+2026-07-28 09:30,Riverbend,JT,P-08,"routine round, nothing to report"
+2026-07-28 11:25,Riverbend,DR,P-29,"routine round, nothing to report"
+2026-07-28 11:48,North Field,SM,P-13,"routine round, nothing to report"
+2026-07-28 11:50,Riverbend,DR,Comp-2,"no vibration, running smooth"
+2026-07-28 14:28,Riverbend,DR,Pump-23,"no leak, temp ok"
+2026-07-28 14:53,Coastal Terminal,HS,P-24,topped up oil
+2026-07-28 18:09,Coastal Terminal,LM,p-03,seal checked ok
+2026-07-29 07:21,Riverbend,JT,Pump-5,greased brgs
+2026-07-29 09:47,Coastal Terminal,LM,PUMP 39,topped up oil
+2026-07-29 14:21,Riverbend,JT,P2,"vib ok, temp ok"
+2026-07-29 18:16,Riverbend,PN,p-26,shaking more than usual
+2026-07-30 07:06,Coastal Terminal,HS,C-03,"no leak, temp ok"
+2026-07-30 07:58,North Field,VR,P-40,topped up oil
+2026-07-30 09:04,Coastal Terminal,LM,p-36,"checked, all ok"
+2026-07-30 09:06,North Field,VR,P-22,"no leak, temp ok"
+2026-07-30 11:04,Riverbend,JT,PUMP 14,"routine round, nothing to report"
+2026-07-30 14:02,Riverbend,PN,P-17,pressure normal
+2026-07-30 14:54,Coastal Terminal,LM,PUMP 18,"no leak, temp ok"
+2026-07-30 18:37,Coastal Terminal,LM,Comp-18,"noise normal, no vib"
+2026-07-30 18:46,Riverbend,DR,PUMP 35,"routine round, nothing to report"
+2026-07-31 06:07,Riverbend,DR,C-17,greased brgs
+2026-07-31 06:27,Coastal Terminal,HS,P21,"routine round, nothing to report"
+2026-07-31 09:19,North Field,AK,P19,seal checked ok
+2026-07-31 09:45,Riverbend,JT,P-26,restarted after repair
+2026-07-31 14:58,Coastal Terminal,RK,Pump-15,seal checked ok
+2026-07-31 18:26,Coastal Terminal,HS,P-30,vib normal
+2026-08-01 09:08,Coastal Terminal,HS,c-15,greased brgs
+2026-08-01 09:58,Riverbend,JT,COMP 20,seal checked ok
+2026-08-01 14:02,Coastal Terminal,LM,PUMP 6,seal checked ok
+2026-08-01 15:20,Riverbend,DR,P-20,topped up oil
+2026-08-02 06:07,Riverbend,JT,PUMP 29,"vib high, told shift lead"
+2026-08-02 14:27,Coastal Terminal,LM,C-06,"checked, all ok"
+2026-08-02 14:56,Riverbend,PN,p-38,topped up oil
+2026-08-02 15:46,Coastal Terminal,RK,P12,"routine round, nothing to report"
+2026-08-02 18:09,North Field,AK,C-16,"no leak, temp ok"
+2026-08-02 18:33,Riverbend,PN,Pump-20,"vibrating, brg noisy"
+2026-08-02 22:47,North Field,AK,P-01,pressure normal
+2026-08-03 06:00,Coastal Terminal,LM,P-27,seal checked ok
+2026-08-03 06:01,North Field,VR,p-07,topped up oil
+2026-08-03 14:13,North Field,SM,P16,pressure normal
+2026-08-03 18:10,North Field,VR,P28,"no leak, temp ok"
+2026-08-03 18:26,North Field,AK,p-25,vib normal
+2026-08-03 18:39,Riverbend,PN,Comp-14,"checked, all ok"
+2026-08-03 18:40,North Field,SM,Comp-19,seal checked ok
+2026-08-03 22:02,North Field,AK,C13,"no leak, temp ok"
+2026-08-03 22:10,North Field,AK,P-37,"routine round, nothing to report"
+2026-08-04 07:00,North Field,VR,Comp-4,topped up oil
+2026-08-04 07:04,North Field,VR,P-04,restarted after repair
+2026-08-04 07:41,Coastal Terminal,RK,PUMP 3,"no leak, temp ok"
+2026-08-04 09:03,North Field,SM,Comp-1,"vib ok, temp ok"
+2026-08-04 09:11,Riverbend,JT,P-29,pressure normal
+2026-08-04 09:27,Riverbend,DR,PUMP 11,restarted after repair
+2026-08-04 11:07,North Field,AK,Pump-31,"no vibration, running smooth"
+2026-08-04 15:37,North Field,VR,P34,seal checked ok
+2026-08-04 18:38,Riverbend,PN,P20,"vib hi, keep an eye"
+2026-08-04 22:08,North Field,VR,Pump-13,topped up oil
+2026-08-04 22:18,Coastal Terminal,LM,c-09,"repaired, bearing replaced"
+2026-08-04 22:51,Riverbend,JT,P11,greased brgs
+2026-08-05 06:14,North Field,AK,C-07,"noise normal, no vib"
+2026-08-05 09:30,Riverbend,PN,Comp-11,"routine round, nothing to report"
+2026-08-05 09:32,Riverbend,JT,P32,"no leak, temp ok"
+2026-08-06 06:24,Coastal Terminal,HS,c-09,greased brgs
+2026-08-06 07:44,Coastal Terminal,HS,C-12,greased brgs
+2026-08-06 09:04,Riverbend,PN,P-26,greased brgs
+2026-08-06 09:40,Coastal Terminal,LM,p-09,vib normal
+2026-08-06 11:18,Coastal Terminal,LM,C-03,topped up oil
+2026-08-06 14:16,Riverbend,DR,P-17,greased brgs
+2026-08-07 06:40,North Field,AK,P10,seal checked ok
+2026-08-07 06:44,Riverbend,DR,C-08,"vib ok, temp ok"
+2026-08-07 07:43,Riverbend,DR,Pump-23,cleaned strainer
+2026-08-07 09:06,North Field,VR,C10,"noise normal, no vib"
+2026-08-07 11:10,Riverbend,JT,P-14,shaking more than usual
+2026-08-07 18:10,Riverbend,JT,C-05,topped up oil
+2026-08-07 18:29,Riverbend,JT,P-05,topped up oil
+2026-08-08 07:57,Coastal Terminal,RK,P-15,"vib ok, temp ok"
+2026-08-08 11:14,Coastal Terminal,RK,P-39,cleaned strainer
+2026-08-08 14:51,Riverbend,DR,PUMP 14,seal checked ok
+2026-08-08 18:18,Coastal Terminal,RK,PUMP 36,"routine round, nothing to report"
+2026-08-08 22:12,Coastal Terminal,HS,P18,"noise normal, no vib"
+2026-08-08 22:12,Riverbend,PN,C-17,pressure normal
+2026-08-08 22:15,Riverbend,JT,p-14,vib high again
+2026-08-08 22:24,Coastal Terminal,LM,P-33,"no leak, temp ok"
+2026-08-08 22:56,Coastal Terminal,LM,p-21,"checked, all ok"
+2026-08-09 06:56,North Field,VR,C16,cleaned strainer
+2026-08-09 09:56,Riverbend,PN,PUMP 35,"no vibration, running smooth"
+2026-08-09 11:35,Riverbend,PN,p-20,back in service after seal change
+2026-08-09 14:25,Riverbend,DR,C-02,"checked, all ok"
+2026-08-10 07:12,Riverbend,PN,P-14,shaking more than usual
+2026-08-10 09:12,Coastal Terminal,RK,C-06,topped up oil
+2026-08-10 14:13,North Field,VR,C13,"no vibration, running smooth"
+2026-08-10 14:39,North Field,AK,P-22,"no leak, temp ok"
+2026-08-10 15:42,Coastal Terminal,RK,P-30,pressure normal
+2026-08-10 15:56,Coastal Terminal,RK,PUMP 24,seal checked ok
+2026-08-10 18:29,Riverbend,JT,Pump-8,"no vibration, running smooth"
+2026-08-10 18:45,Riverbend,DR,c-14,"checked, all ok"
+2026-08-10 22:15,Riverbend,JT,P-02,pressure normal
+2026-08-10 22:55,Coastal Terminal,LM,P-12,topped up oil
+2026-08-11 06:25,Coastal Terminal,LM,C-18,"vib ok, temp ok"
+2026-08-11 07:11,North Field,AK,Pump-31,"checked, all ok"
+2026-08-11 07:32,North Field,SM,C-04,"vib ok, temp ok"
+2026-08-11 14:50,North Field,AK,PUMP 1,"no vibration, running smooth"
+2026-08-11 15:55,Coastal Terminal,HS,Pump-27,"no leak, temp ok"
+2026-08-11 22:44,North Field,AK,P-19,seal checked ok
+2026-08-12 06:10,Coastal Terminal,LM,PUMP 6,seal checked ok
+2026-08-12 06:25,Coastal Terminal,HS,C-15,"vib ok, temp ok"
+2026-08-12 07:48,Riverbend,DR,Pump-20,topped up oil
+2026-08-12 11:33,North Field,VR,p-40,cleaned strainer
+2026-08-12 15:48,Riverbend,DR,P-32,vib normal
+2026-08-12 18:04,North Field,SM,P16,pressure normal
+2026-08-12 18:19,Coastal Terminal,HS,P-03,"vib ok, temp ok"
+2026-08-13 07:01,North Field,SM,COMP 1,"vib ok, temp ok"
+2026-08-13 09:57,North Field,VR,p-28,cleaned strainer
+2026-08-13 14:09,North Field,VR,C7,topped up oil
+2026-08-13 15:54,North Field,SM,P-13,"vib ok, temp ok"
+2026-08-14 06:03,Coastal Terminal,HS,Pump-9,vib normal
+2026-08-14 07:26,Riverbend,DR,PUMP 5,topped up oil
+2026-08-14 09:20,North Field,SM,Comp-19,cleaned strainer
+2026-08-14 09:57,Riverbend,JT,P-38,"no leak, temp ok"
+2026-08-14 18:44,Riverbend,PN,Comp-20,"checked, all ok"
+2026-08-14 22:00,North Field,VR,Pump-25,cleaned strainer
+2026-08-15 06:42,Riverbend,DR,C-11,"no leak, temp ok"
+2026-08-15 07:41,Coastal Terminal,HS,P-36,pressure normal
+2026-08-15 15:30,Coastal Terminal,HS,COMP 12,"no leak, temp ok"
+2026-08-15 18:08,Riverbend,DR,Pump-11,"noise normal, no vib"
+2026-08-15 18:12,North Field,VR,P7,"no leak, temp ok"
+2026-08-15 18:48,Coastal Terminal,HS,P-33,topped up oil
+2026-08-16 07:42,North Field,SM,Pump-4,"no vibration, running smooth"
+2026-08-16 14:27,Riverbend,JT,C-17,seal checked ok
+2026-08-16 14:44,North Field,AK,P-34,"routine round, nothing to report"
+2026-08-16 18:00,Riverbend,DR,PUMP 29,pressure normal
+2026-08-16 22:46,North Field,VR,p-37,vib normal
+2026-08-17 07:32,Riverbend,JT,p-14,restarted after repair
+2026-08-17 09:12,Riverbend,DR,PUMP 35,"vib ok, temp ok"
+2026-08-17 09:16,North Field,VR,C10,"no vibration, running smooth"
+2026-08-17 11:17,Coastal Terminal,LM,C-09,"checked, all ok"
+2026-08-17 14:09,North Field,VR,Pump-10,cleaned strainer
+2026-08-17 14:17,Riverbend,DR,P-02,vib normal
+2026-08-17 18:03,Riverbend,DR,C2,"no leak, temp ok"
+2026-08-17 22:15,North Field,SM,Pump-22,pressure normal
+2026-08-18 06:12,Coastal Terminal,LM,P-18,seal checked ok
+2026-08-18 07:23,Coastal Terminal,HS,P15,vib normal
+2026-08-18 14:21,Coastal Terminal,LM,Pump-21,topped up oil
+2026-08-18 15:42,Riverbend,PN,Comp-8,"routine round, nothing to report"
+2026-08-19 07:16,Coastal Terminal,RK,P-30,pressure normal
+2026-08-19 07:44,Coastal Terminal,HS,c-03,"no leak, temp ok"
+2026-08-19 11:29,North Field,SM,p-01,topped up oil
+2026-08-19 11:38,North Field,VR,Comp-4,seal checked ok
+2026-08-19 14:33,Riverbend,JT,PUMP 17,"routine round, nothing to report"
+2026-08-19 18:49,Riverbend,JT,P-26,topped up oil
+2026-08-20 09:25,Riverbend,JT,PUMP 8,seal checked ok
+2026-08-20 09:54,North Field,AK,c-16,"routine round, nothing to report"
+2026-08-20 09:56,Riverbend,DR,P-23,"routine round, nothing to report"
+2026-08-20 14:39,North Field,SM,P-31,pressure normal
+2026-08-20 15:19,Riverbend,PN,COMP 5,seal checked ok
+2026-08-20 18:00,North Field,SM,P-19,"no leak, temp ok"
+2026-08-21 06:16,Coastal Terminal,HS,p-12,"vib ok, temp ok"
+2026-08-21 07:00,Coastal Terminal,LM,P24,"checked, all ok"
+2026-08-21 07:32,Riverbend,DR,P-38,vib normal
+2026-08-21 09:41,North Field,AK,Comp-13,topped up oil
+2026-08-21 14:03,North Field,AK,P-28,topped up oil
+2026-08-21 14:17,Coastal Terminal,LM,P-39,greased brgs
+2026-08-21 15:34,Riverbend,DR,P14,"routine round, nothing to report"
+2026-08-21 22:28,Coastal Terminal,RK,PUMP 6,pressure normal
+2026-08-22 06:40,Coastal Terminal,RK,COMP 6,cleaned strainer
+2026-08-22 11:07,North Field,VR,Pump-7,topped up oil
+2026-08-22 11:38,North Field,AK,C1,"no leak, temp ok"
+2026-08-22 14:38,Coastal Terminal,HS,Comp-15,pressure normal
+2026-08-22 15:37,Riverbend,DR,P-32,"checked, all ok"
+2026-08-22 15:40,Coastal Terminal,HS,c-18,pressure normal
+2026-08-22 22:07,North Field,AK,P-13,pressure normal
+2026-08-23 06:52,North Field,SM,P-25,"vib ok, temp ok"
+2026-08-23 07:17,Coastal Terminal,RK,C-03,"vib hi, keep an eye"
+2026-08-23 07:22,Coastal Terminal,LM,P9,pressure normal
+2026-08-23 07:22,Coastal Terminal,LM,PUMP 27,"routine round, nothing to report"
+2026-08-23 07:47,Coastal Terminal,LM,C-06,"temp high, fan ok?"
+2026-08-23 09:20,North Field,VR,P-16,vib normal
+2026-08-23 09:54,Riverbend,PN,C-14,"noise normal, no vib"
+2026-08-23 11:06,North Field,VR,COMP 19,cleaned strainer
+2026-08-23 11:49,Riverbend,DR,C-11,pressure normal
+2026-08-23 14:25,North Field,SM,P34,pressure normal
+2026-08-23 18:55,Riverbend,DR,P-05,pressure normal
+2026-08-23 22:25,Coastal Terminal,HS,p-36,vib normal
+2026-08-24 07:56,Riverbend,JT,P-02,topped up oil
+2026-08-24 09:36,Coastal Terminal,HS,PUMP 3,"no vibration, running smooth"
+2026-08-24 09:59,Riverbend,PN,Comp-17,topped up oil
+2026-08-24 14:15,North Field,SM,Pump-10,"routine round, nothing to report"
+2026-08-24 14:22,North Field,VR,P-40,"vib ok, temp ok"
+2026-08-24 15:49,North Field,VR,p-22,"vib ok, temp ok"
+2026-08-24 22:26,Coastal Terminal,LM,p-33,"noise normal, no vib"
+2026-08-24 22:54,Riverbend,DR,Pump-11,"no vibration, running smooth"
+2026-08-25 06:49,Coastal Terminal,HS,Pump-18,cleaned strainer
+2026-08-25 07:37,Riverbend,PN,Pump-20,topped up oil
+2026-08-25 14:02,Riverbend,DR,COMP 2,topped up oil
+2026-08-25 14:36,Riverbend,JT,Pump-35,"no vibration, running smooth"
+2026-08-25 15:43,North Field,SM,Pump-37,"repaired, bearing replaced"
+2026-08-26 06:08,North Field,SM,c-07,pressure normal
+2026-08-26 06:09,Coastal Terminal,RK,P-15,seal checked ok
+2026-08-26 06:15,North Field,SM,C-10,topped up oil
+2026-08-26 06:27,Coastal Terminal,HS,PUMP 30,seal checked ok
+2026-08-26 09:52,North Field,SM,P-04,"vib ok, temp ok"
+2026-08-26 14:30,Coastal Terminal,LM,C-06,restarted after repair
+2026-08-26 22:35,Coastal Terminal,LM,c-12,"vib ok, temp ok"
+2026-08-27 06:44,North Field,VR,P-19,vib normal
+2026-08-27 11:37,Riverbend,PN,c-05,"routine round, nothing to report"
+2026-08-27 11:43,Riverbend,PN,P-23,"vib ok, temp ok"
+2026-08-27 14:36,Riverbend,JT,C-20,topped up oil
+2026-08-27 22:13,North Field,AK,P-01,topped up oil
+2026-08-28 14:54,Riverbend,DR,P-26,greased brgs
+2026-08-29 06:53,Riverbend,PN,C-08,"no vibration, running smooth"
+2026-08-29 09:09,Coastal Terminal,LM,c-09,seal checked ok
+2026-08-29 09:45,Coastal Terminal,HS,P-39,topped up oil
+2026-08-29 15:31,North Field,VR,P-28,topped up oil
+2026-08-29 22:09,Coastal Terminal,LM,p-21,cleaned strainer
+2026-08-29 22:31,Riverbend,DR,Pump-29,topped up oil
+2026-08-29 22:40,Coastal Terminal,HS,P-06,cleaned strainer
+2026-08-30 07:19,Coastal Terminal,RK,Comp-6,"checked, all ok"
+2026-08-30 09:53,Riverbend,JT,PUMP 17,"routine round, nothing to report"
+2026-08-30 14:36,North Field,AK,PUMP 16,vib normal
+2026-08-30 14:46,Coastal Terminal,HS,C3,greased brgs
+2026-08-30 15:40,North Field,VR,P31,"noise normal, no vib"
+2026-08-30 18:08,North Field,AK,COMP 16,pressure normal
+2026-08-30 18:36,Coastal Terminal,LM,Comp-15,topped up oil
+2026-08-30 18:44,Coastal Terminal,HS,PUMP 12,"routine round, nothing to report"
+2026-08-30 22:28,Coastal Terminal,RK,P36,"no vibration, running smooth"
+2026-08-31 06:04,North Field,VR,Comp-19,topped up oil
+2026-08-31 06:43,Riverbend,JT,P5,topped up oil
+2026-08-31 07:02,North Field,VR,P10,"noise normal, no vib"
+2026-08-31 07:58,Coastal Terminal,LM,P-03,"checked, all ok"
+2026-08-31 11:29,Riverbend,PN,P-38,greased brgs
+2026-08-31 18:04,Coastal Terminal,LM,COMP 18,"checked, all ok"
+2026-08-31 18:16,North Field,VR,C4,"noise normal, no vib"
+2026-09-01 06:55,Coastal Terminal,RK,Comp-3,"vibrating, brg noisy"
+2026-09-01 06:56,Riverbend,JT,P-32,topped up oil
+2026-09-01 07:46,Riverbend,DR,P-14,seal checked ok
+2026-09-01 09:04,North Field,SM,P-40,"checked, all ok"
+2026-09-01 11:17,North Field,SM,Comp-13,"vib ok, temp ok"
+2026-09-01 11:53,Riverbend,PN,Pump-2,vib normal
+2026-09-02 07:13,North Field,VR,c-07,"no vibration, running smooth"
+2026-09-02 07:48,Riverbend,JT,P8,pressure normal
+2026-09-02 07:48,North Field,VR,Comp-1,greased brgs
+2026-09-02 09:50,Coastal Terminal,HS,P-18,"vib ok, temp ok"
+2026-09-02 09:55,North Field,AK,P-13,cleaned strainer
+2026-09-02 09:59,Riverbend,DR,PUMP 14,shaking more than usual
+2026-09-02 11:33,Coastal Terminal,RK,PUMP 24,greased brgs
+2026-09-02 14:17,Coastal Terminal,HS,p-33,"checked, all ok"
+2026-09-03 06:38,North Field,VR,Pump-16,"vib high, told shift lead"
+2026-09-03 07:48,North Field,VR,P22,vib normal
+2026-09-03 11:56,Riverbend,JT,C-05,greased brgs
+2026-09-03 14:54,North Field,SM,Pump-34,pressure normal
+2026-09-04 07:11,Coastal Terminal,HS,Pump-9,seal checked ok
+2026-09-04 09:10,Riverbend,DR,C-02,"routine round, nothing to report"
+2026-09-04 09:40,Coastal Terminal,HS,PUMP 30,"vib ok, temp ok"
+2026-09-04 11:37,North Field,SM,Comp-10,pressure normal
+2026-09-04 14:56,North Field,AK,P-37,greased brgs
+2026-09-04 15:10,Coastal Terminal,RK,P-27,pressure normal
+2026-09-04 15:52,North Field,AK,P-04,pressure normal
+2026-09-04 22:28,North Field,AK,p-07,"no vibration, running smooth"
+2026-09-05 06:18,Riverbend,PN,Comp-14,"routine round, nothing to report"
+2026-09-05 06:39,North Field,AK,PUMP 25,seal checked ok
+2026-09-05 06:40,Coastal Terminal,RK,P15,"vib ok, temp ok"
+2026-09-05 11:01,Riverbend,JT,P-38,"vib hi, keep an eye"
+2026-09-05 14:49,Riverbend,JT,C11,"no vibration, running smooth"
+2026-09-05 18:22,Coastal Terminal,HS,P-06,"routine round, nothing to report"
+2026-09-05 22:58,North Field,VR,P-01,greased brgs
+2026-09-06 06:25,Riverbend,DR,P35,pressure normal
+2026-09-06 07:10,North Field,SM,PUMP 28,"noise normal, no vib"
+2026-09-06 07:39,Riverbend,PN,C-20,"no leak, temp ok"
+2026-09-06 07:51,Riverbend,PN,P-11,seal checked ok
+2026-09-06 11:42,Riverbend,PN,P38,"vib high, told shift lead"
+2026-09-06 14:08,North Field,AK,PUMP 31,"vib ok, temp ok"
+2026-09-06 14:23,Coastal Terminal,LM,P-36,"no vibration, running smooth"
+2026-09-06 18:38,Riverbend,JT,Comp-17,seal checked ok
+2026-09-07 07:17,Coastal Terminal,LM,p-39,vib normal
+2026-09-07 14:14,Riverbend,PN,p-26,"checked, all ok"
+2026-09-07 15:46,Riverbend,DR,P-05,"no leak, temp ok"
+2026-09-07 15:54,North Field,VR,PUMP 19,"noise normal, no vib"
+2026-09-07 18:24,Riverbend,PN,P-20,"checked, all ok"
+2026-09-07 22:15,Riverbend,DR,Comp-8,"noise normal, no vib"
+2026-09-08 11:12,Riverbend,DR,P-32,"noise normal, no vib"
+2026-09-08 14:02,Riverbend,JT,P-23,cleaned strainer
+2026-09-08 22:15,Coastal Terminal,HS,Comp-18,greased brgs
+2026-09-08 22:59,Coastal Terminal,RK,C-12,greased brgs
+2026-09-09 07:05,Coastal Terminal,HS,C-06,topped up oil
+2026-09-09 11:40,Riverbend,PN,P-38,"new brg fitted, running"
+2026-09-09 11:45,North Field,SM,PUMP 10,"no leak, temp ok"
+2026-09-09 14:00,North Field,SM,C-04,cleaned strainer
+2026-09-09 14:30,Riverbend,PN,PUMP 11,"vibrating, brg noisy"
+2026-09-09 14:44,North Field,AK,C-16,pressure normal
+2026-09-09 14:51,Riverbend,JT,P17,"checked, all ok"
+2026-09-09 15:34,North Field,AK,C19,"no leak, temp ok"
+2026-09-09 22:30,Riverbend,JT,P-08,seal checked ok
+2026-09-09 22:47,North Field,VR,p-13,topped up oil
+2026-09-10 06:20,Riverbend,JT,P29,"routine round, nothing to report"
+2026-09-10 06:38,Coastal Terminal,HS,Pump-21,"no vibration, running smooth"
+2026-09-10 07:43,Coastal Terminal,RK,P-24,pressure normal
+2026-09-10 07:48,Coastal Terminal,LM,P-03,"no leak, temp ok"
+2026-09-10 14:07,Coastal Terminal,LM,P-12,vib normal
+2026-09-10 14:19,North Field,VR,c-13,"no leak, temp ok"
+2026-09-11 06:22,Riverbend,JT,P-38,"no leak, temp ok"
+2026-09-11 14:37,Coastal Terminal,LM,C-09,"routine round, nothing to report"
+2026-09-11 15:32,Riverbend,DR,C-02,pressure normal
+2026-09-11 15:32,Coastal Terminal,HS,Comp-3,cleaned strainer
+2026-09-11 18:54,Riverbend,JT,Pump-2,"noise normal, no vib"
+2026-09-11 22:30,North Field,AK,P-34,vib normal
+2026-09-12 06:00,North Field,VR,P-04,topped up oil
+2026-09-12 14:52,North Field,VR,P-16,back in service after seal change
+2026-09-12 22:22,Coastal Terminal,HS,COMP 15,"routine round, nothing to report"
+2026-09-13 06:14,North Field,SM,p-40,seal checked ok
+2026-09-13 06:15,North Field,SM,PUMP 37,greased brgs
+2026-09-13 06:59,Riverbend,DR,Pump-14,"no leak, temp ok"
+2026-09-13 11:26,Coastal Terminal,HS,P-30,"vib ok, temp ok"
+2026-09-13 14:21,North Field,SM,P-28,vib normal
+2026-09-13 15:33,Riverbend,PN,C-17,pressure normal
+2026-09-13 18:05,Coastal Terminal,RK,p-06,topped up oil
+2026-09-13 22:13,Riverbend,DR,C5,cleaned strainer
+2026-09-13 22:31,North Field,SM,COMP 1,"no vibration, running smooth"
+2026-09-14 06:09,Coastal Terminal,LM,P-36,"vib ok, temp ok"
+2026-09-14 06:50,Riverbend,PN,COMP 20,"no vibration, running smooth"
+2026-09-14 07:14,Coastal Terminal,LM,p-27,pressure normal
+2026-09-14 07:35,North Field,AK,P-22,topped up oil
+2026-09-14 11:15,North Field,AK,c-07,"no leak, temp ok"
+2026-09-14 14:32,North Field,AK,Pump-1,greased brgs
+2026-09-14 15:18,Coastal Terminal,RK,P-33,cleaned strainer
+2026-09-14 15:20,Riverbend,DR,PUMP 35,greased brgs
+2026-09-14 18:05,Coastal Terminal,RK,P-18,"noise normal, no vib"
+2026-09-14 22:29,North Field,VR,P-07,topped up oil
+2026-09-15 07:19,Riverbend,JT,COMP 8,"routine round, nothing to report"
+2026-09-15 18:23,Riverbend,JT,C-14,topped up oil
+2026-09-16 06:12,Riverbend,DR,P-23,"checked, all ok"
+2026-09-16 11:08,Riverbend,PN,P-05,"no leak, temp ok"
+2026-09-16 18:26,North Field,SM,p-31,vib normal
+2026-09-16 22:47,North Field,SM,C-10,"routine round, nothing to report"
+2026-09-17 06:44,North Field,VR,C-16,"no vibration, running smooth"
+2026-09-17 07:25,Coastal Terminal,HS,c-06,"no leak, temp ok"
+2026-09-17 09:58,North Field,VR,P-19,cleaned strainer
+2026-09-17 11:17,Coastal Terminal,LM,PUMP 9,greased brgs
+2026-09-17 18:34,North Field,AK,C-19,"routine round, nothing to report"
+2026-09-17 22:30,North Field,AK,C-04,pressure normal
+2026-09-18 06:21,North Field,AK,Pump-25,greased brgs
+2026-09-18 06:46,Riverbend,JT,C-11,"checked, all ok"
+2026-09-18 07:44,Riverbend,DR,P32,"routine round, nothing to report"
+2026-09-18 11:44,North Field,AK,P-10,vib normal
+2026-09-18 14:37,North Field,AK,P-13,"vib ok, temp ok"
+2026-09-18 15:44,Riverbend,PN,COMP 2,"checked, all ok"
+2026-09-18 18:24,North Field,SM,P-34,seal checked ok
+2026-09-18 18:54,Riverbend,JT,Pump-17,vib normal
+2026-09-18 18:57,North Field,VR,P4,"repaired, bearing replaced"
+2026-09-18 22:34,Coastal Terminal,HS,Pump-15,vib normal
+2026-09-18 22:44,Riverbend,JT,Pump-11,greased brgs
+2026-09-19 06:06,Coastal Terminal,RK,P-39,"routine round, nothing to report"
+2026-09-19 07:12,Riverbend,PN,Pump-20,"noise normal, no vib"
+2026-09-19 07:25,Coastal Terminal,HS,c-18,"no leak, temp ok"
+2026-09-19 11:03,North Field,VR,P16,topped up oil
+2026-09-19 22:27,Coastal Terminal,HS,p-12,"no leak, temp ok"
+2026-09-20 06:19,North Field,VR,p-37,greased brgs
+2026-09-20 14:28,Riverbend,JT,PUMP 26,seal checked ok
+2026-09-20 15:10,Riverbend,PN,P-29,vib normal
+2026-09-20 22:06,North Field,VR,P-04,"vib ok, temp ok"
+2026-09-21 06:53,North Field,AK,P28,"no leak, temp ok"
+2026-09-21 07:18,North Field,SM,P-07,seal checked ok
+2026-09-21 11:20,Coastal Terminal,LM,C-12,"vib ok, temp ok"
+2026-09-21 14:13,North Field,SM,P-01,cleaned strainer
+2026-09-21 14:34,North Field,VR,c-01,"routine round, nothing to report"
+2026-09-21 18:24,Coastal Terminal,LM,c-09,greased brgs
+2026-09-22 06:19,Riverbend,DR,P-08,"routine round, nothing to report"
+2026-09-22 06:31,North Field,AK,C7,"no leak, temp ok"
+2026-09-22 09:56,Riverbend,PN,P-38,"vib ok, temp ok"
+2026-09-22 11:17,Coastal Terminal,LM,P-21,pressure normal
+2026-09-22 11:44,Riverbend,DR,P-02,"noise normal, no vib"
+2026-09-22 11:49,North Field,VR,C-13,seal checked ok
+2026-09-22 14:22,Coastal Terminal,HS,P24,seal checked ok
+2026-09-22 15:04,Coastal Terminal,RK,P-03,seal checked ok
+2026-09-22 15:20,Riverbend,PN,Comp-14,greased brgs
+2026-09-22 15:29,Coastal Terminal,LM,p-30,pressure normal
+2026-09-23 06:27,Coastal Terminal,RK,C3,"vib ok, temp ok"
+2026-09-23 06:31,North Field,AK,P-40,cleaned strainer
+2026-09-23 06:39,North Field,SM,P-31,topped up oil
+2026-09-23 14:45,Coastal Terminal,RK,COMP 15,greased brgs
+2026-09-23 14:47,Riverbend,PN,p-05,"no vibration, running smooth"
+2026-09-23 15:20,Coastal Terminal,RK,P-06,vib normal
+2026-09-23 22:35,Coastal Terminal,LM,p-27,topped up oil
+2026-09-24 07:22,North Field,VR,C-19,"checked, all ok"
+2026-09-24 07:36,Riverbend,JT,C20,"noise normal, no vib"
+2026-09-24 18:48,Riverbend,DR,C17,vib normal
+2026-09-25 07:27,North Field,SM,C-16,greased brgs
+2026-09-25 11:40,Coastal Terminal,RK,Pump-33,seal checked ok
+2026-09-25 15:05,Riverbend,JT,P14,"noise normal, no vib"
+2026-09-25 15:06,Riverbend,DR,P-35,cleaned strainer
+2026-09-25 15:17,Coastal Terminal,LM,Pump-18,"noise normal, no vib"
+2026-09-25 15:46,North Field,AK,c-10,seal checked ok
+2026-09-25 18:07,North Field,SM,p-22,seal checked ok
+2026-09-25 18:46,Riverbend,DR,P-17,topped up oil
+2026-09-26 06:08,Riverbend,JT,Comp-5,"noise normal, no vib"
+2026-09-26 06:24,Riverbend,PN,C-11,"noise normal, no vib"
+2026-09-26 07:15,Riverbend,DR,C-02,pressure normal
+2026-09-26 15:53,Coastal Terminal,LM,PUMP 39,greased brgs
+2026-09-27 07:27,Coastal Terminal,LM,P36,"routine round, nothing to report"
+2026-09-27 09:32,North Field,SM,C4,"vib ok, temp ok"
+2026-09-27 11:01,North Field,VR,P-19,"no vibration, running smooth"
+2026-09-27 15:22,Riverbend,PN,C-08,greased brgs
+2026-09-27 18:21,North Field,AK,P-13,pressure normal
+2026-09-28 11:49,North Field,VR,P-25,"no vibration, running smooth"
+2026-09-28 14:36,Riverbend,DR,P-23,"routine round, nothing to report"
+2026-09-28 22:10,North Field,AK,P-07,"no vibration, running smooth"
+2026-09-29 06:34,Coastal Terminal,HS,p-15,"noise normal, no vib"
+2026-09-29 09:04,Coastal Terminal,LM,P24,seal checked ok
+2026-09-29 15:32,North Field,VR,p-04,pressure normal
+2026-09-29 15:43,Riverbend,DR,P-02,vib normal
+2026-09-29 18:42,Coastal Terminal,HS,C9,vib normal
+2026-09-29 18:47,North Field,VR,P-37,greased brgs
+2026-09-29 18:50,Riverbend,PN,p-29,pressure normal
+2026-09-30 06:19,Coastal Terminal,RK,P-09,cleaned strainer
+2026-09-30 09:01,Coastal Terminal,RK,PUMP 24,vib high again
+2026-09-30 09:22,Riverbend,PN,p-38,seal checked ok
+2026-09-30 11:11,Coastal Terminal,RK,C-12,seal checked ok
+2026-09-30 11:40,Coastal Terminal,HS,P-27,"vib ok, temp ok"
+2026-09-30 14:17,Coastal Terminal,HS,C18,"no vibration, running smooth"
+2026-09-30 14:20,North Field,AK,Pump-28,"no vibration, running smooth"
+2026-09-30 15:07,Riverbend,DR,P32,"no vibration, running smooth"
+2026-09-30 22:08,Coastal Terminal,LM,C-06,"no leak, temp ok"
+2026-09-30 22:46,Coastal Terminal,HS,C-06,"vibrating, brg noisy"
+2026-10-01 06:26,Riverbend,PN,PUMP 11,"checked, all ok"
+2026-10-01 09:08,Riverbend,PN,P-20,"checked, all ok"
+2026-10-01 09:41,North Field,VR,Pump-10,pressure normal
+2026-10-01 09:57,Riverbend,JT,Pump-8,"no vibration, running smooth"
+2026-10-01 11:20,North Field,SM,P16,topped up oil
+2026-10-01 14:49,Riverbend,DR,c-20,vib normal
+2026-10-01 22:10,Riverbend,PN,PUMP 26,greased brgs
+2026-10-01 22:23,North Field,AK,Pump-34,topped up oil
+2026-10-02 07:21,Coastal Terminal,RK,p-12,pressure normal
+2026-10-02 15:26,North Field,VR,C-10,"no leak, temp ok"
+2026-10-02 15:38,Riverbend,PN,C-14,"vib ok, temp ok"
+2026-10-02 18:13,North Field,AK,COMP 1,"no leak, temp ok"
+2026-10-03 06:35,North Field,AK,C16,topped up oil
+2026-10-03 06:43,North Field,AK,P-22,"checked, all ok"
+2026-10-03 09:06,Riverbend,JT,Comp-11,pressure normal
+2026-10-03 09:20,Coastal Terminal,LM,P-30,"no leak, temp ok"
+2026-10-03 09:48,North Field,SM,C-07,"vib ok, temp ok"
+2026-10-03 11:43,Riverbend,PN,COMP 17,topped up oil
+2026-10-03 15:00,Coastal Terminal,HS,p-21,"noise normal, no vib"
+2026-10-03 22:05,Riverbend,DR,P-17,"routine round, nothing to report"
+2026-10-04 07:13,North Field,SM,PUMP 19,"vib ok, temp ok"
+2026-10-04 07:24,Coastal Terminal,LM,P-36,seal checked ok
+2026-10-04 09:48,Coastal Terminal,LM,P3,"no leak, temp ok"
+2026-10-04 14:11,Coastal Terminal,LM,P-18,"no vibration, running smooth"
+2026-10-04 14:59,North Field,VR,P-01,vib normal
+2026-10-04 15:20,Riverbend,JT,C2,topped up oil
+2026-10-04 15:55,Riverbend,JT,c-05,"routine round, nothing to report"
+2026-10-05 06:29,Riverbend,JT,P-05,"checked, all ok"
+2026-10-05 06:30,North Field,SM,C-13,"no leak, temp ok"
+2026-10-05 07:38,Riverbend,DR,PUMP 23,seal checked ok
+2026-10-05 09:25,Coastal Terminal,RK,PUMP 6,"routine round, nothing to report"
+2026-10-05 22:43,North Field,AK,P31,"routine round, nothing to report"
+2026-10-06 07:19,Riverbend,DR,PUMP 35,seal checked ok
+2026-10-06 11:18,North Field,VR,P-40,"no leak, temp ok"
+2026-10-06 15:17,Coastal Terminal,HS,C-03,cleaned strainer
+2026-10-06 15:54,North Field,AK,PUMP 37,"no leak, temp ok"
+2026-10-06 22:00,Coastal Terminal,HS,p-39,greased brgs
+2026-10-06 22:00,Coastal Terminal,RK,COMP 15,"routine round, nothing to report"
+2026-10-06 22:15,Riverbend,DR,Comp-8,vib normal
+2026-10-06 22:20,Coastal Terminal,HS,P-24,"no vibration, running smooth"
+2026-10-07 06:30,Riverbend,JT,Pump-32,"routine round, nothing to report"
+2026-10-07 06:40,Coastal Terminal,HS,C18,topped up oil
+2026-10-07 09:45,North Field,AK,COMP 19,"checked, all ok"
+2026-10-07 11:06,Riverbend,JT,P-14,greased brgs
+2026-10-07 14:31,Coastal Terminal,HS,C-09,"routine round, nothing to report"
+2026-10-07 22:04,North Field,VR,Pump-25,topped up oil
+2026-10-07 22:19,Coastal Terminal,RK,P33,pressure normal
+2026-10-08 11:25,North Field,VR,Pump-13,seal checked ok
+2026-10-08 11:31,Riverbend,JT,P20,"vibration up, logged"
+2026-10-08 14:51,Riverbend,JT,PUMP 29,"no vibration, running smooth"
+2026-10-08 18:53,North Field,AK,P28,"no vibration, running smooth"
+2026-10-08 22:14,North Field,AK,P10,pressure normal
+2026-10-09 06:19,Riverbend,JT,P2,"vib high, told shift lead"
+2026-10-09 06:42,North Field,AK,Comp-1,"checked, all ok"
+2026-10-09 09:29,Coastal Terminal,RK,P15,seal checked ok
+2026-10-09 09:57,Riverbend,PN,P-38,"no leak, temp ok"
+2026-10-09 11:36,North Field,SM,Pump-34,"no leak, temp ok"
+2026-10-09 11:55,Riverbend,DR,P-20,pressure normal
+2026-10-09 18:06,Coastal Terminal,HS,Comp-12,"vibrating, brg noisy"
+2026-10-10 06:54,Coastal Terminal,HS,C-12,cleaned strainer
+2026-10-10 07:11,North Field,VR,P-04,topped up oil
+2026-10-10 09:46,North Field,SM,P-07,"noise normal, no vib"
+2026-10-10 14:28,North Field,AK,P22,"no leak, temp ok"
+2026-10-10 18:13,North Field,AK,C4,"checked, all ok"
+2026-10-10 18:27,Riverbend,JT,C20,greased brgs
+2026-10-11 06:24,Riverbend,DR,PUMP 20,"vib high, told shift lead"
+2026-10-11 07:18,Riverbend,JT,Comp-17,"no vibration, running smooth"
+2026-10-11 09:05,Riverbend,PN,C-14,greased brgs
+2026-10-11 11:02,Coastal Terminal,LM,Pump-21,"checked, all ok"
+2026-10-11 18:16,North Field,SM,p-16,"checked, all ok"
+2026-10-12 09:01,Riverbend,PN,PUMP 2,vib normal
+2026-10-12 14:04,Coastal Terminal,RK,P-27,"vib ok, temp ok"
+2026-10-12 14:53,Riverbend,PN,P11,vib high again
+2026-10-12 15:19,Riverbend,DR,P-08,vib normal
+2026-10-12 18:07,Coastal Terminal,HS,P-12,"no leak, temp ok"
+2026-10-12 18:07,Riverbend,JT,C-11,"no leak, temp ok"
+2026-10-12 18:12,Coastal Terminal,RK,COMP 6,greased brgs
+2026-10-12 22:04,Coastal Terminal,HS,P-30,vib normal
+2026-10-12 22:52,North Field,AK,C-16,vib normal
+2026-10-13 06:48,Riverbend,DR,P-20,"vib hi, keep an eye"
+2026-10-13 07:01,Riverbend,PN,P26,pressure normal
+2026-10-13 07:07,Coastal Terminal,HS,C-15,vib normal
+2026-10-13 09:19,Riverbend,DR,C5,cleaned strainer
+2026-10-13 11:44,Coastal Terminal,RK,PUMP 9,greased brgs
+2026-10-13 15:55,North Field,AK,c-13,topped up oil
+2026-10-14 06:04,North Field,AK,P31,seal checked ok
+2026-10-14 14:59,Riverbend,PN,P-14,"no vibration, running smooth"
+2026-10-14 18:40,Coastal Terminal,RK,Pump-33,"noise normal, no vib"
+2026-10-14 22:27,Coastal Terminal,LM,PUMP 24,vib normal
+2026-10-15 06:37,Coastal Terminal,LM,P18,pressure normal
+2026-10-15 07:14,Riverbend,JT,Comp-8,vib normal
+2026-10-15 07:51,Riverbend,DR,P-17,cleaned strainer
+2026-10-15 09:13,North Field,SM,C-10,cleaned strainer
+2026-10-15 09:14,Coastal Terminal,HS,P-36,"checked, all ok"
+2026-10-15 11:10,Riverbend,PN,P23,"checked, all ok"
+2026-10-15 11:24,Riverbend,PN,P-05,pressure normal
+2026-10-15 14:56,Coastal Terminal,HS,P-39,vib normal
+2026-10-15 18:11,Coastal Terminal,LM,Pump-3,"no vibration, running smooth"
+2026-10-16 06:10,Riverbend,PN,PUMP 38,"checked, all ok"
+2026-10-16 06:16,Riverbend,JT,P-11,restarted after repair
+2026-10-16 11:46,Riverbend,DR,P17,"vibrating, brg noisy"
+2026-10-16 14:15,Coastal Terminal,RK,c-03,"noise normal, no vib"
+2026-10-16 14:50,Coastal Terminal,RK,PUMP 6,"noise normal, no vib"
+2026-10-16 22:19,Coastal Terminal,RK,Comp-9,seal checked ok
+2026-10-16 22:39,North Field,AK,C-07,vib normal
+2026-10-16 22:49,Coastal Terminal,RK,Comp-18,"no leak, temp ok"
+2026-10-17 06:07,North Field,AK,P-19,"vib ok, temp ok"
+2026-10-17 11:12,Riverbend,PN,c-02,topped up oil
+2026-10-17 14:06,North Field,VR,P-25,pressure normal
+2026-10-17 14:16,North Field,SM,PUMP 34,"vib ok, temp ok"
+2026-10-17 18:10,North Field,AK,PUMP 28,seal checked ok
+2026-10-17 18:45,North Field,AK,P-01,"no vibration, running smooth"
+2026-10-18 06:01,Riverbend,PN,P-35,"no vibration, running smooth"
+2026-10-18 06:13,North Field,SM,Comp-19,greased brgs
+2026-10-18 06:44,Riverbend,JT,P-20,"new brg fitted, running"
+2026-10-18 09:21,Riverbend,DR,COMP 17,pressure normal
+2026-10-18 11:38,North Field,VR,P-16,greased brgs
+2026-10-18 15:07,North Field,SM,P-07,"no leak, temp ok"
+2026-10-18 22:29,Coastal Terminal,HS,Comp-12,greased brgs
+2026-10-19 06:27,North Field,VR,Pump-13,cleaned strainer
+2026-10-19 09:10,Riverbend,DR,PUMP 32,"routine round, nothing to report"
+2026-10-19 11:50,North Field,VR,PUMP 37,"vib ok, temp ok"
+2026-10-19 14:08,North Field,VR,p-22,pressure normal
+2026-10-19 14:16,North Field,AK,p-40,greased brgs
+2026-10-19 22:33,Riverbend,JT,P29,"checked, all ok"
+2026-10-20 06:21,North Field,VR,C-16,cleaned strainer
+2026-10-20 07:05,Riverbend,DR,PUMP 20,"vib ok, temp ok"
+2026-10-20 11:53,Riverbend,PN,PUMP 17,restarted after repair
+2026-10-20 14:52,North Field,SM,C4,"routine round, nothing to report"
+2026-10-21 07:50,Riverbend,DR,P-11,pressure normal
+2026-10-21 11:37,Coastal Terminal,RK,P-21,topped up oil
+2026-10-21 15:42,North Field,AK,P-10,greased brgs
+2026-10-21 18:31,Coastal Terminal,RK,P9,cleaned strainer
+2026-10-22 06:25,North Field,SM,Pump-4,greased brgs
+2026-10-22 06:45,North Field,VR,COMP 1,pressure normal
+2026-10-22 07:48,Coastal Terminal,HS,P-03,"vib ok, temp ok"
+2026-10-22 11:39,Coastal Terminal,LM,P-18,"checked, all ok"
+2026-10-22 15:20,North Field,AK,C-10,"noise normal, no vib"
+2026-10-22 18:51,Coastal Terminal,LM,p-15,"routine round, nothing to report"
+2026-10-22 22:49,Coastal Terminal,HS,C15,seal checked ok
+2026-10-23 09:00,Coastal Terminal,RK,c-18,vib normal
+2026-10-23 11:42,Coastal Terminal,RK,PUMP 36,"noise normal, no vib"
+2026-10-23 11:59,Riverbend,PN,PUMP 2,seal checked ok
+2026-10-23 14:19,Riverbend,JT,P-17,"noise normal, no vib"
+2026-10-23 14:36,Riverbend,DR,Comp-5,pressure normal
+2026-10-23 14:46,Riverbend,PN,C-14,vib normal
+2026-10-23 18:29,Riverbend,PN,C-20,vib normal
+2026-10-23 22:20,Coastal Terminal,RK,C-09,topped up oil
+2026-10-23 22:27,Coastal Terminal,RK,p-12,"checked, all ok"
+2026-10-23 22:43,Riverbend,JT,C11,"vib ok, temp ok"
+2026-10-24 06:46,Riverbend,PN,Comp-8,"vib ok, temp ok"
+2026-10-24 07:11,Coastal Terminal,LM,P-30,greased brgs
+2026-10-24 07:20,Riverbend,DR,p-05,"routine round, nothing to report"
+2026-10-24 09:52,North Field,AK,C13,"noise normal, no vib"
+2026-10-24 14:06,Riverbend,JT,PUMP 14,"vib ok, temp ok"
+2026-10-24 14:29,Coastal Terminal,RK,P-06,cleaned strainer
+2026-10-24 14:44,Riverbend,PN,p-08,greased brgs
+2026-10-24 18:01,North Field,VR,C-07,"noise normal, no vib"
+2026-10-24 22:43,Coastal Terminal,HS,P27,"vib ok, temp ok"
+2026-10-24 22:45,North Field,AK,PUMP 1,topped up oil
+2026-10-25 07:31,Coastal Terminal,LM,Pump-33,topped up oil
+2026-10-25 09:05,North Field,SM,p-22,"vib high, told shift lead"
+2026-10-25 09:55,Riverbend,DR,c-17,"checked, all ok"
+2026-10-25 11:21,Coastal Terminal,RK,Comp-6,"routine round, nothing to report"
+2026-10-25 14:16,North Field,VR,C19,"no leak, temp ok"
+2026-10-25 15:15,North Field,SM,P-25,"noise normal, no vib"
+2026-10-25 22:53,Coastal Terminal,HS,P-39,"checked, all ok"
+2026-10-26 14:13,Riverbend,JT,P-26,"routine round, nothing to report"
+2026-10-26 18:25,North Field,AK,p-28,cleaned strainer
+2026-10-27 06:45,North Field,VR,PUMP 13,pressure normal
+2026-10-27 07:03,Coastal Terminal,LM,COMP 3,"no vibration, running smooth"
+2026-10-27 07:34,North Field,AK,PUMP 31,greased brgs
+2026-10-27 11:16,Riverbend,PN,P-38,"routine round, nothing to report"
+2026-10-27 11:42,Riverbend,JT,P20,cleaned strainer
+2026-10-27 14:37,North Field,VR,P-07,"routine round, nothing to report"
+2026-10-27 14:43,Riverbend,JT,COMP 2,topped up oil
+2026-10-27 15:17,Coastal Terminal,RK,P-24,seal checked ok
+2026-10-28 06:07,Riverbend,PN,P23,cleaned strainer
+2026-10-28 06:31,Coastal Terminal,RK,P-09,"checked, all ok"
+2026-10-28 07:13,North Field,VR,P-16,"noise normal, no vib"
+2026-10-28 07:23,Coastal Terminal,RK,COMP 12,"no vibration, running smooth"
+2026-10-28 11:32,North Field,SM,PUMP 34,topped up oil
+2026-10-28 15:56,North Field,AK,P37,"checked, all ok"
+2026-10-28 18:58,Riverbend,PN,P-11,seal checked ok
+2026-10-29 06:38,North Field,SM,Pump-4,"vib ok, temp ok"
+2026-10-29 07:14,North Field,AK,C-16,"routine round, nothing to report"
+2026-10-29 07:48,North Field,SM,COMP 4,"routine round, nothing to report"
+2026-10-29 15:12,Riverbend,JT,P-35,"routine round, nothing to report"
+2026-10-29 15:37,North Field,VR,P40,seal checked ok
+2026-10-30 11:03,North Field,SM,P-19,"vib ok, temp ok"
+2026-10-30 14:49,North Field,VR,P-22,pressure normal
+2026-10-31 06:03,Riverbend,DR,Pump-8,greased brgs
+2026-10-31 06:09,Riverbend,JT,P-29,cleaned strainer
+2026-10-31 11:21,Coastal Terminal,HS,Pump-3,"checked, all ok"
+2026-10-31 15:49,Riverbend,JT,Comp-8,"no vibration, running smooth"
+2026-10-31 18:11,Riverbend,JT,P2,"no leak, temp ok"
+2026-11-01 07:55,Riverbend,DR,C11,cleaned strainer
+2026-11-01 09:23,Riverbend,JT,P-32,"vib ok, temp ok"
+2026-11-01 15:44,Coastal Terminal,LM,C-09,"no leak, temp ok"
+2026-11-01 15:49,Coastal Terminal,HS,C-18,"no vibration, running smooth"
+2026-11-01 18:25,Coastal Terminal,RK,PUMP 15,seal checked ok
+2026-11-01 18:25,Coastal Terminal,HS,Comp-15,"routine round, nothing to report"
+2026-11-01 22:15,North Field,VR,Pump-10,"no vibration, running smooth"

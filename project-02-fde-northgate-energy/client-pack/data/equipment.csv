@@ -1,0 +1,61 @@
+machine_id,type,site,model,installed_year,criticality
+P-01,Centrifugal pump,North Field,Orion 80,2009,C
+P-02,Centrifugal pump,Riverbend,KV-450,2005,C
+P-03,Centrifugal pump,Coastal Terminal,Orion 120,2023,C
+P-04,Centrifugal pump,North Field,Orion 120,2023,C
+P-05,Centrifugal pump,Riverbend,KV-300,2015,C
+P-06,Centrifugal pump,Coastal Terminal,KV-300,2008,B
+P-07,Centrifugal pump,North Field,Orion 120,2009,A
+P-08,Centrifugal pump,Riverbend,KV-450,2009,B
+P-09,Centrifugal pump,Coastal Terminal,Orion 80,2014,B
+P-10,Centrifugal pump,North Field,KV-300,2018,B
+P-11,Centrifugal pump,Riverbend,Orion 80,2020,B
+P-12,Centrifugal pump,Coastal Terminal,KV-450,2020,C
+P-13,Centrifugal pump,North Field,KV-300,2015,B
+P-14,Centrifugal pump,Riverbend,Orion 120,2011,A
+P-15,Centrifugal pump,Coastal Terminal,Orion 120,2018,A
+P-16,Centrifugal pump,North Field,Orion 120,2019,B
+P-17,Centrifugal pump,Riverbend,Orion 120,2016,C
+P-18,Centrifugal pump,Coastal Terminal,KV-300,2021,C
+P-19,Centrifugal pump,North Field,KV-450,2013,A
+P-20,Centrifugal pump,Riverbend,Orion 120,2005,B
+P-21,Centrifugal pump,Coastal Terminal,Orion 120,2010,A
+P-22,Centrifugal pump,North Field,Orion 120,2009,B
+P-23,Centrifugal pump,Riverbend,Orion 120,2016,B
+P-24,Centrifugal pump,Coastal Terminal,Orion 120,2023,B
+P-25,Centrifugal pump,North Field,KV-450,2019,B
+P-26,Centrifugal pump,Riverbend,KV-300,2004,A
+P-27,Centrifugal pump,Coastal Terminal,Orion 120,2020,B
+P-28,Centrifugal pump,North Field,Orion 80,2012,B
+P-29,Centrifugal pump,Riverbend,Orion 120,2020,B
+P-30,Centrifugal pump,Coastal Terminal,KV-300,2023,B
+P-31,Centrifugal pump,North Field,Orion 120,2016,A
+P-32,Centrifugal pump,Riverbend,Orion 120,2008,A
+P-33,Centrifugal pump,Coastal Terminal,Orion 120,2019,A
+P-34,Centrifugal pump,North Field,Orion 120,2014,B
+P-35,Centrifugal pump,Riverbend,Orion 120,2015,A
+P-36,Centrifugal pump,Coastal Terminal,KV-300,2020,A
+P-37,Centrifugal pump,North Field,Orion 120,2006,C
+P-38,Centrifugal pump,Riverbend,KV-450,2005,A
+P-39,Centrifugal pump,Coastal Terminal,KV-300,2009,C
+P-40,Centrifugal pump,North Field,Orion 80,2014,A
+C-01,Gas compressor,North Field,TX-2,2013,B
+C-02,Gas compressor,Riverbend,Meridian 9,2019,A
+C-03,Gas compressor,Coastal Terminal,Meridian 9,2011,B
+C-04,Gas compressor,North Field,Meridian 9,2010,B
+C-05,Gas compressor,Riverbend,TX-2,2014,A
+C-06,Gas compressor,Coastal Terminal,TX-2,2020,B
+C-07,Gas compressor,North Field,Meridian 9,2014,B
+C-08,Gas compressor,Riverbend,TX-2,2016,A
+C-09,Gas compressor,Coastal Terminal,TX-4,2008,A
+C-10,Gas compressor,North Field,TX-4,2022,A
+C-11,Gas compressor,Riverbend,TX-2,2021,B
+C-12,Gas compressor,Coastal Terminal,Meridian 9,2013,A
+C-13,Gas compressor,North Field,TX-2,2016,B
+C-14,Gas compressor,Riverbend,TX-4,2018,B
+C-15,Gas compressor,Coastal Terminal,TX-4,2013,A
+C-16,Gas compressor,North Field,TX-4,2015,A
+C-17,Gas compressor,Riverbend,TX-2,2017,A
+C-18,Gas compressor,Coastal Terminal,TX-4,2017,B
+C-19,Gas compressor,North Field,TX-4,2017,A
+C-20,Gas compressor,Riverbend,Meridian 9,2019,A

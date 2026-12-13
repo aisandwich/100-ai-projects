@@ -1,0 +1,25 @@
+failure_id,machine_id,site,failed_on,downtime_days,cause,lost_production_inr
+F-001,P-20,Riverbend,2026-05-28,3,Shaft seal failure,2700000
+F-002,P-16,North Field,2026-05-31,2,Bearing failure,2800000
+F-003,P-05,Riverbend,2026-06-18,2,Bearing failure,1800000
+F-004,P-02,Riverbend,2026-06-18,1,Shaft seal failure,900000
+F-005,C-13,North Field,2026-06-21,3,"Overheating, valve damage",4200000
+F-006,P-03,Coastal Terminal,2026-06-22,3,Impeller damage,5400000
+F-007,C-06,Coastal Terminal,2026-07-07,1,"Overheating, valve damage",1800000
+F-008,P-15,Coastal Terminal,2026-07-09,4,Misalignment,7200000
+F-009,P-31,North Field,2026-07-11,2,Bearing failure,2800000
+F-010,P-35,Riverbend,2026-07-23,1,Bearing failure,900000
+F-011,P-26,Riverbend,2026-07-30,1,Bearing failure,900000
+F-012,P-04,North Field,2026-07-31,4,Impeller damage,5600000
+F-013,P-11,Riverbend,2026-07-31,4,Bearing failure,3600000
+F-014,C-09,Coastal Terminal,2026-08-03,1,Cooling failure,1800000
+F-015,P-20,Riverbend,2026-08-07,2,Bearing failure,1800000
+F-016,P-14,Riverbend,2026-08-13,4,Shaft seal failure,3600000
+F-017,P-37,North Field,2026-08-23,2,Misalignment,2800000
+F-018,C-06,Coastal Terminal,2026-08-24,2,"Overheating, valve damage",3600000
+F-019,P-16,North Field,2026-09-08,4,Misalignment,5600000
+F-020,P-38,Riverbend,2026-09-08,1,Shaft seal failure,900000
+F-021,P-04,North Field,2026-09-15,3,Impeller damage,4200000
+F-022,P-11,Riverbend,2026-10-14,2,Impeller damage,1800000
+F-023,P-20,Riverbend,2026-10-15,3,Shaft seal failure,2700000
+F-024,P-17,Riverbend,2026-10-17,3,Impeller damage,2700000
