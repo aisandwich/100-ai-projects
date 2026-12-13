@@ -24,7 +24,7 @@ Everything a real client would hand you on day one, in [`client-pack/`](client-p
 7. **Put it where people work.** A 6 am message: five machines, and why.
 
 ## What happened when we ran it (Claude, Pro plan, Opus 5.5)
-We gave Claude the brief and interviews first, then the data. These are the real results from that run.
+We gave Claude the brief and interviews first, then the data. These are the real results from that run. The four prompts, word for word, are in [prompts.md](prompts.md).
 
 **Step 1, requirements.** Before seeing any data, Claude picked out the field engineer's rule from his interview: Riverbend's old pump sensors read low, and two vibration notes in a week means the problem is real.
 
