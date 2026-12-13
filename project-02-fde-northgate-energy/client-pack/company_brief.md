@@ -37,7 +37,7 @@ Each machine has a criticality rating: **A** stops production when it fails, **B
 | `interviews/03_it_lead.md` | Where the data lives and what's wrong with it |
 | `data/equipment.csv` | The 60 machines: site, model, install year, criticality |
 | `data/sensor_readings.csv` | Daily vibration (mm/s) and temperature (°C) per machine, May to October 2026 |
-| `data/maintenance_notes.csv` | 1,151 notes written by field technicians |
+| `data/maintenance_notes.csv` | 1,157 notes written by field technicians |
 | `data/failure_log.csv` | The 24 breakdowns: when, how long, why, what it cost |
 
 ## Your engagement
